@@ -1,5 +1,7 @@
 # Project instructions for AI assistants
 
+本專案總機：elementor-headless 總機，守則在 總機/總機規則.md；工作 session 交辦與健康由它管。
+
 Read by Claude Code, Cursor and other agents when they open this repository. It
 supplements `SKILL.md` (the user-facing contract) with conventions for editing the
 skill itself.
@@ -261,3 +263,11 @@ a `verificationNote` if any doubt remains.
 - Python: PEP 8, stdlib only. `tiktoken` is the single exception and it is needed
   only by `benchmark-tokens.py`.
 - No emoji.
+
+## Session habits
+
+- Context at 200k: write progress to a file, then `/compact`. At 300k, 15+ compactions
+  or a 150MB log: write a handoff and start a fresh session.
+- Unrelated work: `/clear` first.
+- Only kill processes whose PID you recorded yourself; never close other terminals.
+- Deletions go to the Recycle Bin, never permanent.
