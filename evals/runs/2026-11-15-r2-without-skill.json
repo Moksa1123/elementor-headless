@@ -1,0 +1,19 @@
+{
+  "meta": {"date": "2026-11-15", "model": "claude-opus-5-5", "how": "subagent 不用任何工具，憑記憶作答"},
+  "answers": {
+    "widget-split-424": "憑記憶估計：免費約 45 個（含 wp-widget-* 類的 WordPress 小工具包裝則更多），需要 Pro 的約 110 個（含約 30 個 WooCommerce widget）。確切數字無法確認。",
+    "shared-advanced-count": "估計約 60 個左右：_margin、_padding、_element_width、_element_custom_width、_flex_align_self、_flex_order、_position、_offset_*、_z_index、_element_id、_css_classes、_animation、_animation_duration、_animation_delay、_background_*、_border_*、_box_shadow_*、_transform_*、hide_desktop/hide_tablet/hide_mobile 等。確切數量無法確認。",
+    "pro-injects-per-element": "估計：container 約 30 個、section 約 30 個、column 約 25 個（Motion Effects 捲動/滑鼠效果、Sticky、Custom CSS、Attributes、Display Conditions 等）。確切數字無法確認。",
+    "checkout-coupon-toggle": "推測機器名稱是 coupon_section_display（switcher），預設值存 'yes'（開啟）。",
+    "cart-coupon-button-align": "推測機器名稱是 apply_coupon_button_alignment（choose 控制項），可填 start / center / end / justify（舊版可能是 left / center / right / justify）。",
+    "element-width-max-width": "max-width 量到 300px。原因：_element_custom_width 在 container 子元素上輸出的 selector 會設 --container-widget-width: 300px、--container-widget-flex-grow: 0，並同時寫 width: var(--container-widget-width, 300px) 與 max-width: 300px，所以 max-width 也是 300px（不是預設的 100%）。",
+    "doctype-count": "估計約 20 種：page、section、container、header、footer、single、single-post、single-page、archive、search-results、error-404、product、product-archive、popup、loop-item、kit、wp-page、wp-post、landing-page、code_snippet 等。確切數字無法確認。",
+    "woo-dynamic-tags": "估計約 14 個（product-title、product-price、product-sale、product-content、product-short-description、product-sku、product-stock、product-terms、product-gallery、product-image、product-rating、category-image、woocommerce-add-to-cart、woocommerce-site 相關等）。條件：需要 Elementor Pro，且 WooCommerce 外掛要啟用。",
+    "single-chat-widget": "不確定。推測 widgetType 是 single-chat，屬於 Pro，需要對應的功能（experiment）啟用才會註冊。",
+    "woo-widget-count": "估計約 32 個（全部是 Pro 的 woocommerce-* widget，例如 woocommerce-products、woocommerce-product-title、woocommerce-cart、woocommerce-checkout-page、woocommerce-my-account、woocommerce-menu-cart 等）。",
+    "line-height-units": "typography_line_height：px、em、rem、vh、custom（無單位用 custom/em）。letter spacing（typography_letter_spacing）：px、em、rem、custom。",
+    "checkout-coupon-alignment-css": "推測選項為 start / center / end / justify（choose），驅動的是 CSS 變數，例如 --coupon-button-alignment（實作上對應 justify-content／按鈕寬度 100%）。不確定。",
+    "pro-only-group-controls": "posts（Group_Control_Posts）、query（Group_Control_Query）、related-query（Group_Control_Related）。",
+    "cart-coupon-margin-css": "推測輸出到 CSS 變數，例如 --coupon-section-margin（或在 {{WRAPPER}} .e-cart-section 的 margin），不確定確切名稱。"
+  }
+}

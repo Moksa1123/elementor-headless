@@ -101,7 +101,9 @@ When a Chinese query finds nothing, `el.py` names the words it could not map.
 | 「給我一個能用的起手架構」 | skeleton | `el.py skeleton` |
 | a word that matches nothing | - | retry in English; still nothing → `data/pending.csv` |
 
-Add `--json` for machine-readable output, `--minimal` on `widget` / `container`
+`--grep` is a plain substring match, not a regex (`a|b` finds nothing). `--json`
+is global and goes before the subcommand: `el.py --json widget heading`. Add
+`--minimal` on `widget` / `container`
 / `common` for compact rows, and `el.py quick widgets|container|types` for the
 small hot index. **Never read `data/elementor-schema.json` into context** - it is
 megabytes of JSON; `el.py` is its query. `data/*.csv` are for `grep`.

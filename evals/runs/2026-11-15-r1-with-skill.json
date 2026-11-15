@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "date": "2026-11-15",
+    "model": "claude-opus-5-5",
+    "how": "subagent 讀 SKILL.md、用 el.py 查"
+  },
+  "answers": {
+    "widget-split-424": "共 173 個 widget：免費 74 個、需要 Pro 99 個（另有 3 個 element：container/section/column）。來源：el.py stats（Elementor 4.2.4 / Pro 4.2.3，2026-09-12 抽取，WooCommerce 啟用、其他外掛隔離）。",
+    "shared-advanced-count": "211 個。每個 classic widget 的 Advanced 分頁共用控制項（el.py common / el.py stats 的 shared controls 211）。其中 46 個是 Pro 注入的（motion effects、sticky、custom_css、_attributes、e_display_conditions）。",
+    "pro-injects-per-element": "Elementor Pro 4.2.3 額外注入：container 79 個、section 78 個、column 73 個（el.py pro 的 Per-element injection counts）。對照：注入每個 widget 的是 46 個。",
+    "checkout-coupon-toggle": "控制項是 coupon_section_display（content 分頁 coupon_section「Coupon」區塊，switcher），預設值 \"yes\"（開啟時存 'yes'，關閉存空字串 ''）。整個 widget 是 Elementor Pro 限定，且需要 WooCommerce 啟用才存在。",
+    "cart-coupon-button-align": "apply_coupon_button_alignment（choose 類型），可填值：start、center、end、justify；支援響應式（_tablet、_mobile）。只在 section_coupon_display = \"yes\" 時生效。Elementor Pro 限定、需要 WooCommerce。",
+    "cart-customize-elements": "section_cart_show_customize_elements（select2，多選）的選項值：customize_order_summary、customize_coupon、customize_totals。Elementor Pro 限定、需要 WooCommerce。",
+    "login-show-register": "show_register（content 分頁 section_login_content「Additional Options」，switcher），預設 \"yes\"（開 'yes'、關 ''）。Login 整個 widget 是 Elementor Pro 限定。",
+    "form-button-width-options": "button_width（section_buttons「Buttons」，select，支援 _tablet/_mobile），選項值：''（空）、100、80、75、70、66、60、50、40、33、30、25、20，預設 \"100\"。Form widget 整個是 Elementor Pro，所以這個控制項是 Pro。",
+    "icon-box-position-legacy": "會輸出 elementor-position-block-start。classes_dictionary 先把舊值重新對應：left→inline-start、right→inline-end、top→block-start、bottom→block-end（el.py 印 legacy:top->block-start）。現在合法的選項值：inline-start、inline-end、block-start、block-end，預設 block-start（class 樣式 elementor-position-<value>；平板/手機是 elementor-tablet-position-<value>／elementor-mobile-position-<value>，不是 _tablet 後綴 class）。注意 position 需要 selected_icon[value] 非空才有作用。",
+    "element-width-max-width": "量到的 max-width 會是 100%，不是 300px。Elementor 編譯出的頁面 CSS 確實寫了 max-width:300px（.elementor-<id> .elementor-element.elementor-element-<id>，specificity (0,3,0)），但 Elementor 自己的 frontend.css 有 .elementor.elementor .e-con > .elementor-widget { max-width: 100% }，specificity (0,4,0)，蓋過它。寬度本身仍會生效，是透過 --container-widget-width 變數（width: var(--container-widget-width, 300px)）。此結論來自瀏覽器 sweep（Elementor 4.1.4 / Pro 4.1.2 量測，verification-evidence.md：292 個瀏覽器偵測到的覆寫中 242 個是這件事）。另外 _element_custom_width 只在 _element_width = initial 時生效。",
+    "doctype-count": "25 種（el.py doctypes）：免費的有 cloud-template-preview、container、kit、not-supported、page、post、wp-page、wp-post；Pro 的有 archive、code_snippet、error-404、floating-buttons、footer、header、loop-item、popup、product、product-archive、product-post、search-results、section、single、single-page、single-post、widget。",
+    "woo-dynamic-tags": "woocommerce 群組有 13 個動態標籤：woocommerce-add-to-cart、woocommerce-category-image-tag、woocommerce-product-content-tag、woocommerce-product-gallery-tag、woocommerce-product-image-tag、woocommerce-product-price-tag、woocommerce-product-rating-tag、woocommerce-product-sale-tag、woocommerce-product-short-description-tag、woocommerce-product-sku-tag、woocommerce-product-stock-tag、woocommerce-product-terms-tag、woocommerce-product-title-tag。條件：所有動態標籤都需要 Elementor Pro，woocommerce 群組還需要 WooCommerce 外掛啟用。綁在 settings.__dynamic__.<control>。",
+    "single-chat-widget": "widgetType 是 contact-buttons，Free（免費）。需要 experiment:container（Container 實驗功能啟用）才會存在；130 個自有控制項。（對照：Multi Chat 是 contact-buttons-var-1，Pro。）",
+    "hide-tablet-value": "hide_tablet 要存 \"hidden-tablet\"（switcher 的 return_value，on:'hidden-tablet'，關閉存 ''）。輸出 class elementor-hidden-tablet。存 \"yes\" 會輸出 elementor-yes，什麼都不會隱藏。",
+    "container-content-width-class": "content_width 選項值：boxed、full，預設 \"boxed\"。在 wrapper 上輸出 class e-con-<value>，即 e-con-boxed 或 e-con-full。boxed 時用 boxed_width（--content-width），full 時用 width（--width）。"
+  }
+}

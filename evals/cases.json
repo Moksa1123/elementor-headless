@@ -4,106 +4,316 @@
     {
       "id": "widget-split-424",
       "question": "Elementor 4.2.4 搭配 Elementor Pro 4.2.3（WooCommerce 啟用、其他外掛關閉）註冊的 widget 中，免費的有幾個、需要 Pro 的有幾個？",
-      "must": [["(?<!\\d)74(?!\\d)"], ["(?<!\\d)99(?!\\d)"]],
+      "must": [
+        [
+          "(?<!\\d)74(?!\\d)"
+        ],
+        [
+          "(?<!\\d)99(?!\\d)"
+        ]
+      ],
       "source": "python tools/el.py stats",
       "trust": "measured"
     },
     {
       "id": "shared-advanced-count",
       "question": "Elementor 4.2.4 裡，每個 classic widget 都共用的 Advanced 分頁控制項（padding、margin、motion effects…那一組）總共有幾個？",
-      "must": [["(?<!\\d)211(?!\\d)"]],
+      "must": [
+        [
+          "(?<!\\d)211(?!\\d)"
+        ]
+      ],
       "source": "python tools/el.py common --list-only",
       "trust": "measured"
     },
     {
       "id": "pro-injects-per-element",
       "question": "Elementor Pro 4.2.3 在免費的 container、section、column 三種元素上，各額外注入幾個控制項？",
-      "must": [["(?<!\\d)79(?!\\d)"], ["(?<!\\d)78(?!\\d)"], ["(?<!\\d)73(?!\\d)"]],
+      "must": [
+        [
+          "(?<!\\d)79(?!\\d)"
+        ],
+        [
+          "(?<!\\d)78(?!\\d)"
+        ],
+        [
+          "(?<!\\d)73(?!\\d)"
+        ]
+      ],
       "source": "python tools/el.py pro",
       "trust": "measured"
     },
     {
       "id": "checkout-coupon-toggle",
       "question": "Elementor Pro 4.2.3 的 WooCommerce Checkout widget（woocommerce-checkout-page）有一個優惠券區塊。開關這個區塊的控制項機器名稱是什麼？預設值存什麼？",
-      "must": [["coupon_section_display"], ["[\"'`]yes[\"'`]|預設[^\\n]{0,12}yes|default[^\\n]{0,12}yes"]],
+      "must": [
+        [
+          "coupon_section_display"
+        ],
+        [
+          "[\"'`]yes[\"'`]|預設[^\\n]{0,12}yes|default[^\\n]{0,12}yes"
+        ]
+      ],
       "source": "python tools/el.py widget woocommerce-checkout-page --grep coupon_section",
-      "trust": "measured"
+      "trust": "measured",
+      "retired": "2026-11-15 第 2 輪沒 skill 也答對（無鑑別度）"
     },
     {
       "id": "cart-coupon-button-align",
       "question": "Elementor Pro 4.2.3 的 WooCommerce Cart widget（woocommerce-cart）裡，「套用優惠券」按鈕的對齊控制項機器名稱是什麼？可以填哪些值？",
-      "must": [["apply_coupon_button_alignment"], ["justify"], ["(?<![\\w-])start(?![\\w-])"]],
+      "must": [
+        [
+          "apply_coupon_button_alignment"
+        ],
+        [
+          "justify"
+        ],
+        [
+          "(?<![\\w-])start(?![\\w-])"
+        ]
+      ],
       "source": "python tools/el.py widget woocommerce-cart --grep apply_coupon_button_alignment",
-      "trust": "measured"
+      "trust": "measured",
+      "retired": "2026-11-15 第 2 輪沒 skill 也答對（無鑑別度）"
     },
     {
       "id": "cart-customize-elements",
       "question": "Elementor Pro 4.2.3 Cart widget 的 section_cart_show_customize_elements（選擇要自訂哪些區塊）有哪些選項值？",
-      "must": [["customize_coupon"], ["customize_order_summary"], ["customize_totals"]],
+      "must": [
+        [
+          "customize_coupon"
+        ],
+        [
+          "customize_order_summary"
+        ],
+        [
+          "customize_totals"
+        ]
+      ],
       "source": "python tools/el.py widget woocommerce-cart --grep section_cart_show_customize_elements",
-      "trust": "measured"
+      "trust": "measured",
+      "retired": "2026-11-15 第 1 輪沒 skill 也答對（無鑑別度）"
     },
     {
       "id": "login-show-register",
       "question": "Elementor Pro 4.2.3 的 Login widget 中，控制是否顯示「註冊」連結的控制項機器名稱是什麼？預設值？",
-      "must": [["show_register"], ["[\"'`]yes[\"'`]|預設[^\\n]{0,12}yes|default[^\\n]{0,12}yes"]],
+      "must": [
+        [
+          "show_register"
+        ],
+        [
+          "[\"'`]yes[\"'`]|預設[^\\n]{0,12}yes|default[^\\n]{0,12}yes"
+        ]
+      ],
       "source": "python tools/el.py widget login --grep show_register",
-      "trust": "measured"
+      "trust": "measured",
+      "retired": "2026-11-15 第 1 輪沒 skill 也答對（無鑑別度）"
     },
     {
       "id": "form-button-width-options",
       "question": "Elementor Form widget 的送出按鈕寬度控制項機器名稱是什麼？完整的選項值清單是什麼？這個控制項是 Free 還是 Pro？",
-      "must": [["button_width"], ["(?<!\\d)66(?!\\d)"], ["(?<!\\d)33(?!\\d)"], ["(?<!\\d)20(?!\\d)"], ["Pro"]],
+      "must": [
+        [
+          "button_width"
+        ],
+        [
+          "(?<!\\d)66(?!\\d)"
+        ],
+        [
+          "(?<!\\d)33(?!\\d)"
+        ],
+        [
+          "(?<!\\d)20(?!\\d)"
+        ],
+        [
+          "Pro"
+        ]
+      ],
       "source": "python tools/el.py widget form --grep button_width",
-      "trust": "measured"
+      "trust": "measured",
+      "retired": "2026-11-15 第 1 輪沒 skill 也答對（無鑑別度）"
     },
     {
       "id": "icon-box-position-legacy",
       "question": "在 Elementor 4.2.4 的 icon-box 把 position 設成舊值 \"top\"，wrapper 實際會輸出哪個 class？這個控制項現在合法的選項值是哪幾個？",
-      "must": [["elementor-position-block-start"], ["inline-start"], ["block-end"]],
+      "must": [
+        [
+          "elementor-position-block-start"
+        ],
+        [
+          "inline-start"
+        ],
+        [
+          "block-end"
+        ]
+      ],
       "source": "python tools/el.py widget icon-box --grep position",
-      "trust": "measured"
+      "trust": "measured",
+      "retired": "2026-11-15 第 1 輪沒 skill 也答對（無鑑別度）"
     },
     {
       "id": "element-width-max-width",
       "question": "在 container 裡的 widget 用 Advanced 的 _element_width=initial、_element_custom_width=300px，前台用瀏覽器量 max-width 會是多少？為什麼？",
-      "must": [["100 ?%"], ["e-con ?> ?\\.elementor-widget|\\(0, ?4, ?0\\)|frontend\\.css"]],
+      "must": [
+        [
+          "100 ?%"
+        ],
+        [
+          "e-con ?> ?\\.elementor-widget|\\(0, ?4, ?0\\)|frontend\\.css"
+        ]
+      ],
       "source": "references/verification-evidence.md（sweep-browser，4.1.4 / Pro 4.1.2，2026-07-12）",
       "trust": "measured"
     },
     {
       "id": "doctype-count",
       "question": "這個 skill 的抽取站台（Elementor 4.2.4 / Pro 4.2.3）上，_elementor_template_type 合法的值有幾種？",
-      "must": [["(?<!\\d)25(?!\\d)"]],
+      "must": [
+        [
+          "(?<!\\d)25(?!\\d)"
+        ]
+      ],
       "source": "python tools/el.py doctypes",
       "trust": "measured"
     },
     {
       "id": "woo-dynamic-tags",
       "question": "Elementor 的動態標籤（__dynamic__）中，woocommerce 群組有幾個？使用它們需要什麼條件？",
-      "must": [["(?<!\\d)13(?!\\d)"], ["Pro"], ["WooCommerce"]],
+      "must": [
+        [
+          "(?<!\\d)13(?!\\d)"
+        ],
+        [
+          "Pro"
+        ],
+        [
+          "WooCommerce"
+        ]
+      ],
       "source": "python tools/el.py tags --group woocommerce",
       "trust": "measured"
     },
     {
       "id": "single-chat-widget",
       "question": "Elementor 裡標題叫「Single Chat」的 widget，機器名稱（widgetType）是什麼？是 Free 還是 Pro？要什麼條件才會存在？",
-      "must": [["contact-buttons(?!-)"], ["free|免費"], ["container"]],
+      "must": [
+        [
+          "contact-buttons(?!-)"
+        ],
+        [
+          "free|免費"
+        ],
+        [
+          "container"
+        ]
+      ],
       "source": "python tools/el.py widgets --grep \"Single Chat\"",
       "trust": "measured"
     },
     {
       "id": "hide-tablet-value",
       "question": "Elementor 的 Advanced → Responsive「在平板隱藏」，在 _elementor_data 裡 hide_tablet 要存什麼值才會真的隱藏？",
-      "must": [["hidden-tablet"]],
+      "must": [
+        [
+          "hidden-tablet"
+        ]
+      ],
       "source": "python tools/el.py common --grep hide_tablet",
-      "trust": "measured"
+      "trust": "measured",
+      "retired": "2026-11-15 第 1 輪沒 skill 也答對（無鑑別度）"
     },
     {
       "id": "container-content-width-class",
       "question": "Elementor container 的 content_width 有哪些選項值？預設是哪個？它在 wrapper 上輸出什麼 class？",
-      "must": [["boxed"], ["full"], ["e-con-(boxed|full|<value>)"]],
+      "must": [
+        [
+          "boxed"
+        ],
+        [
+          "full"
+        ],
+        [
+          "e-con-(boxed|full|<value>)"
+        ]
+      ],
       "source": "python tools/el.py container --grep content_width",
+      "trust": "measured",
+      "retired": "2026-11-15 第 1 輪沒 skill 也答對（無鑑別度）"
+    },
+    {
+      "id": "woo-widget-count",
+      "question": "在 Elementor 4.2.4 / Pro 4.2.3 的資料裡，有幾個 widget 要 WooCommerce 外掛啟用才會存在？",
+      "must": [
+        [
+          "(?<!\\d)29(?!\\d)"
+        ]
+      ],
+      "source": "python tools/el.py widgets --requires woocommerce",
+      "trust": "measured"
+    },
+    {
+      "id": "line-height-units",
+      "question": "Elementor 4.2.4 的 heading widget，typography_line_height 這個 slider 可以用哪些單位（units）？letter spacing 呢？",
+      "must": [
+        [
+          "(?<![\\w-])lh(?![\\w-])"
+        ],
+        [
+          "rlh"
+        ],
+        [
+          "custom"
+        ]
+      ],
+      "source": "python tools/el.py widget heading --grep typography_line_height",
+      "trust": "measured"
+    },
+    {
+      "id": "checkout-coupon-alignment-css",
+      "question": "Elementor Pro 4.2.3 WooCommerce Checkout widget 的 coupon_alignment 有哪些選項？它驅動的是哪個 CSS 屬性或 CSS 變數？",
+      "must": [
+        [
+          "--coupon-title-alignment"
+        ]
+      ],
+      "source": "python tools/el.py widget woocommerce-checkout-page --grep coupon_alignment",
+      "trust": "measured"
+    },
+    {
+      "id": "pro-only-group-controls",
+      "question": "Elementor 的 group control（像 typography、background 那種）中，哪幾個只有 Elementor Pro 才有？請列出全部機器名稱。",
+      "must": [
+        [
+          "motion_fx"
+        ],
+        [
+          "query-group"
+        ],
+        [
+          "related-query"
+        ],
+        [
+          "taxonomy-query"
+        ],
+        [
+          "(?<![\\w-])posts(?![\\w-])"
+        ]
+      ],
+      "source": "python tools/el.py pro",
+      "trust": "measured"
+    },
+    {
+      "id": "cart-coupon-margin-css",
+      "question": "Elementor Pro 4.2.3 Cart widget 的 customize_coupon_section_margin 控制項，實際輸出到哪些 CSS 屬性／變數？",
+      "must": [
+        [
+          "--sections-margin"
+        ],
+        [
+          "grid-row-gap"
+        ]
+      ],
+      "source": "python tools/el.py widget woocommerce-cart --grep customize_coupon_section_margin",
       "trust": "measured"
     }
   ]

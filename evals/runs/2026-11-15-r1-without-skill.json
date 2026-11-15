@@ -1,0 +1,17 @@
+{"meta": {"date": "2026-11-15", "model": "claude-opus-5-5", "how": "subagent 不用任何工具，憑記憶作答"}, "answers": {
+"widget-split-424": "憑記憶估計：免費 widget 約 64 個（含 WordPress 內建小工具包裝成的 wp-widget-*），需要 Pro 的約 100 個（含 WooCommerce 相關 widget）。確切數字無法確認，這是猜測。",
+"shared-advanced-count": "估計約 90 個左右（_margin、_padding、_element_width、_element_custom_width、_position、_z_index、_element_id、_css_classes、motion effects、_background*、_border*、_transform*、hide_desktop/hide_tablet/hide_mobile 等，含 responsive 變體）。確切數字是猜測。",
+"pro-injects-per-element": "猜測：container 約 20 個、section 約 20 個、column 約 15 個（主要是 Motion Effects 捲動/滑鼠效果、Sticky、Custom CSS、Display Conditions、Attributes 等）。",
+"checkout-coupon-toggle": "猜測：控制項機器名稱 coupons_display（開關 SWITCHER），預設值存字串 \"yes\"。",
+"cart-coupon-button-align": "猜測：機器名稱 coupon_button_alignment（responsive，CHOOSE），可填值 start、center、end、justify（舊版可能為 left/center/right/justify）。",
+"cart-customize-elements": "猜測選項值：customize_order_summary（購物車商品表）、customize_coupon（優惠券）、customize_totals（購物車總計）、customize_update_cart（更新購物車按鈕）、customize_checkout_button（前往結帳按鈕）等，多選 SELECT2。",
+"login-show-register": "機器名稱 show_register（SWITCHER），預設值 \"yes\"（顯示）。",
+"form-button-width-options": "機器名稱 button_width（responsive SELECT）。選項值：''（預設）、'20'、'25'、'33'、'40'、'50'、'60'、'66'、'75'、'80'、'100'。Form widget 是 Pro，所以這個控制項是 Pro。",
+"icon-box-position-legacy": "猜測：舊值 \"top\" 會被對應到新邏輯值，wrapper 輸出 class elementor-position-block-start（若未轉換則是 elementor-position-top）。目前合法選項值：inline-start、block-start、inline-end（新版也可能含 block-end）。",
+"element-width-max-width": "猜測 max-width 為 300px。在 container（flex）裡，_element_width=initial 會讓 widget 加上 elementor-widget__width-initial class，並把 _element_custom_width 寫成 CSS 變數 --container-widget-width:300px，同時 --container-widget-flex-grow:0；CSS 規則用 width 與 max-width 都吃這個變數，所以瀏覽器量到 max-width 是 300px。",
+"doctype-count": "猜測約 22 種（page、section、container、header、footer、single、single-post、single-page、archive、search-results、error-404、popup、loop-item、product、product-archive、kit、wp-page、wp-post、landing-page、code_snippet、cloud-template-preview 等）。",
+"woo-dynamic-tags": "猜測 woocommerce 群組約 11 個（woocommerce-product-price-tag、product-sale-tag、product-content、product-short-description、product-sku、product-stock、product-rating、product-terms、product-title、product-image、product-gallery、category-image 等）。條件：需要 Elementor Pro，且 WooCommerce 外掛必須啟用。",
+"single-chat-widget": "猜測 widgetType 為 single-chat，屬於 Pro；需要啟用對應的實驗功能（或特定整合模組）才會註冊存在。這題無法確定。",
+"hide-tablet-value": "hide_tablet 要存字串 \"hidden-tablet\"（SWITCHER 的 return_value），存 \"yes\" 不會生效；會輸出 elementor-hidden-tablet class。",
+"container-content-width-class": "content_width 選項值：boxed、full；預設 boxed。wrapper 輸出 class e-con-boxed 或 e-con-full（boxed 時內部另有 e-con-inner）。"
+}}
