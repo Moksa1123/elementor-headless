@@ -1,0 +1,6 @@
+# Maintainer tools only. The user path (el.py, validate-page.py, convert-html.py,
+# verify-live.py, verify-schema.py, test_elementor.py) is Python standard library.
+tiktoken      # build-hotdata.py / build-indexes.py token report, benchmark-tokens.py
+playwright    # sweep-browser.py, sweep-widgets.py, sweep-hover.py, verify-browser.py,
+              # verify-interactions.py  (then: playwright install chromium)
+anthropic     # from-description.py (plus an ANTHROPIC_API_KEY)
