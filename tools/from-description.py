@@ -147,8 +147,12 @@ Examples:
     p.add_argument("description", help="description of the page layout")
     p.add_argument("--output", "-o", help="output JSON file")
     p.add_argument("--api-key", help="Anthropic API key (or set ANTHROPIC_API_KEY env var)")
+    p.add_argument("--validate", choices=["free", "pro"], metavar="TARGET",
+                   help="with --output: run validate-page.py --target TARGET; exit 1 unless 0 errors")
 
     args = p.parse_args()
+    if args.validate and not args.output:
+        p.error("--validate needs --output")
 
     json_str = generate_from_description(args.description, args.api_key)
 
@@ -156,6 +160,11 @@ Examples:
         output_path = Path(args.output)
         output_path.write_text(json_str + "\n", encoding="utf-8")
         print(f"✓ Written: {output_path}")
+        if args.validate:
+            import subprocess
+            print(f"validate-page.py --target {args.validate}:", flush=True)
+            sys.exit(subprocess.call([sys.executable, str(HERE / "validate-page.py"),
+                                      str(output_path), "--target", args.validate]))
         print(f"Next: python tools/validate-page.py {output_path}")
     else:
         print(json_str)

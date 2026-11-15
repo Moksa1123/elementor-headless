@@ -387,6 +387,8 @@ def main():
     p.add_argument("--js-hints", help="output JS/feature hints to file")
     p.add_argument("--auto-layout", choices=["container", "flex"], default="container",
                    help="default layout for divs")
+    p.add_argument("--validate", choices=["free", "pro"], metavar="TARGET",
+                   help="run validate-page.py --target TARGET on the output; exit 1 unless it reports 0 errors")
 
     args = p.parse_args()
 
@@ -423,7 +425,17 @@ def main():
     print("\n📋 Summary:")
     print(f"  HTML elements: {converter.element_id_counter}")
     print(f"  JS features detected: {len(converter.js_hints)}")
+    if args.validate:
+        sys.exit(run_validate(output_path, args.validate))
     print(f"  Next: python tools/validate-page.py {output_path}")
+
+
+def run_validate(page: Path, target: str) -> int:
+    """The generator's own gate: validate-page.py must report 0 errors."""
+    import subprocess
+    sys.stdout.flush()
+    print(f"\nvalidate-page.py --target {target}:", flush=True)
+    return subprocess.call([sys.executable, str(HERE / "validate-page.py"), str(page), "--target", target])
 
 
 if __name__ == "__main__":
