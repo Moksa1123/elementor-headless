@@ -90,6 +90,8 @@ class ReleaseGates(unittest.TestCase):
         node = shutil.which("node")
         if not node:
             self.skipTest("node not installed")
+        if not (ROOT / "bin" / "install.mjs").exists():
+            self.skipTest("installed copy: the npm installer is repo-only")
         inst = str(ROOT / "bin" / "install.mjs")
         with tempfile.TemporaryDirectory() as t:
             for argv in (["--list"], ["--dry-run", "claude-code"]):
@@ -110,6 +112,8 @@ class ReleaseGates(unittest.TestCase):
         npm = shutil.which("npm")
         if not npm:
             self.skipTest("npm not installed")
+        if not (ROOT / "package.json").exists():
+            self.skipTest("installed copy: package.json is repo-only")
         p = subprocess.run([npm, "pack", "--dry-run", "--json"], capture_output=True, text=True,
                            encoding="utf-8", cwd=ROOT, shell=os.name == "nt")
         self.assertEqual(p.returncode, 0, p.stderr)
