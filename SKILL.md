@@ -91,7 +91,8 @@ When a Chinese query finds nothing, `el.py` names the words it could not map.
 | 「這個值 JSON 要怎麼寫」 | control types | `el.py type slider` · `el.py group typography` |
 | 「哪個欄位控制 border-radius」 | CSS → control | `el.py css border-radius` |
 | 「平板／手機版可以分開設嗎」 | responsive | `el.py breakpoints` · `el.py widget X --grep Y` → `rwd:` |
-| 「免費版做得到嗎」「這是 Pro 嗎」 | Free/Pro diff | `el.py pro --check custom_css sticky` (exit 1 = needs Pro) |
+| 「免費版做得到嗎」「這是 Pro 嗎」 | Free/Pro diff | `el.py pro --check custom_css sticky` (exit 1 = needs Pro); `el.py pro` also prints what Pro injects per element (container / section / column) |
+| 「前台量到的值不一樣」「被覆寫了嗎」 | rendered sweeps (4.1.4) | [verification-evidence.md](references/verification-evidence.md) · `grep <control> data/browser-verification.csv` |
 | 「這個網站有這個 widget 嗎」 | site gates | `el.py widget <name>` → `requires:` · `el.py widgets --requires woocommerce` |
 | 「動態標籤」「綁 ACF／商品價格」 | dynamic tags (all Pro) | `el.py tags --group woocommerce` |
 | 「隱藏頁面標題」「Canvas 版型」 | page settings | `el.py page-settings` |

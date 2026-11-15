@@ -74,6 +74,7 @@ RULES: list[tuple[str, str, str]] = [
     (r"Elementor 4\.1\.4 / Pro 4\.1\.2 \(2026-07-12\)", "fixed",
      "version and date of the render sweeps (references/verification-evidence.md); historical"),
     (r"controls new in 4\.2\.x", "fixed", "version family of the current extraction"),
+    (r"rendered sweeps \(4\.1\.4\)", "fixed", "version the render sweeps ran on (verification-evidence.md); historical"),
     (r"snapshot 2026-11-10", "fixed", "PO-Revision-Date of Elementor's zh-TW translation used for terms-zh.csv"),
     (r"2026-11-15: self-test", "fixed", "date of the last full self-test + number check"),
     (r"\b7-char lowercase hex", "fixed", "Elementor element id format"),
