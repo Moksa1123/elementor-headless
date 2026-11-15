@@ -111,3 +111,7 @@ zh,en,note,source,trust
 版面配置,layout,Layout tab,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
 樣式,style,Style tab,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
 進階,advanced,Advanced tab,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+價格,price,Price strings come from Pro / WooCommerce widgets; not in the free translation,,inferred
+說明,description,Description,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+搜尋,search,Search,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+登入,login,Login is a Pro widget; not in the free translation,,inferred
