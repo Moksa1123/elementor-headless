@@ -1,100 +1,100 @@
-widget,title,categories
-animated-headline,Animated Headline,pro-elements
-archive-posts,Archive Posts,theme-elements-archive
-author-box,Author Box,theme-elements-single|theme-elements-archive
-blockquote,Blockquote,pro-elements
-call-to-action,Call to Action,pro-elements
-code-highlight,Code Highlight,pro-elements
-contact-buttons-var-1,Multi Chat,general
-contact-buttons-var-10,Interactive,general
-contact-buttons-var-3,Info Button Box,general
-contact-buttons-var-4,Vertical Links,general
-contact-buttons-var-5,Classic,general
-contact-buttons-var-6,Quick Access Bar,general
-contact-buttons-var-7,Mobile Bar,general
-contact-buttons-var-8,Resource Box,general
-contact-buttons-var-9,Animated Classic,general
-countdown,Countdown,pro-elements
-facebook-button,Facebook Button,pro-elements
-facebook-comments,Facebook Comments,pro-elements
-facebook-embed,Facebook Embed,pro-elements
-facebook-page,Facebook Page,pro-elements
-flip-box,Flip Box,pro-elements
-floating-bars-var-2,Ticker,general
-floating-bars-var-3,Coupon,general
-form,Form,pro-elements
-gallery,Gallery,pro-elements
-global,Global,pro-elements
-hotspot,Hotspot,pro-elements
-link-in-bio-var-2,Classic,link-in-bio
-link-in-bio-var-3,Showcase,link-in-bio
-link-in-bio-var-4,Links,link-in-bio
-link-in-bio-var-5,Services,link-in-bio
-link-in-bio-var-6,Portfolio Bio,link-in-bio
-link-in-bio-var-7,Business Card,link-in-bio
-login,Login,pro-elements
-loop-carousel,Loop Carousel,pro-elements
-loop-grid,Loop Grid,pro-elements
-lottie,Lottie,pro-elements
-media-carousel,Media Carousel,pro-elements
-nav-menu,WordPress Menu,pro-elements|theme-elements
-nested-carousel,Carousel,pro-elements
-off-canvas,Off-Canvas,pro-elements
-paypal-button,PayPal Button,pro-elements
-portfolio,Portfolio,pro-elements
-post-comments,Post Comments,theme-elements-single
-post-info,Post Info,theme-elements-single
-post-navigation,Post Navigation,theme-elements-single
-posts,Posts,pro-elements
-price-list,Price List,pro-elements
-price-table,Price Table,pro-elements
-progress-tracker,Progress Tracker,pro-elements|theme-elements-single
-reviews,Reviews,pro-elements
-search,Search,pro-elements
-search-form,Search Form,theme-elements
-share-buttons,Share Buttons,pro-elements
-sitemap,Sitemap,theme-elements
-slides,Slides,pro-elements
-stripe-button,Stripe Button,pro-elements
-table-of-contents,Table of Contents,pro-elements|theme-elements-single
-taxonomy-filter,Taxonomy Filter,pro-elements
-template,Template,pro-elements
-testimonial-carousel,Testimonial Carousel,pro-elements
-theme-archive-title,Archive Title,theme-elements-archive
-theme-page-title,Page Title,theme-elements
-theme-post-content,Post Content,theme-elements-single
-theme-post-excerpt,Post Excerpt,theme-elements-single
-theme-post-featured-image,Featured Image,theme-elements-single
-theme-post-title,Post Title,theme-elements-single
-theme-site-logo,Site Logo,theme-elements
-theme-site-title,Site Title,theme-elements
-video-playlist,Video Playlist,pro-elements
-wc-add-to-cart,Custom Add To Cart,woocommerce-elements
-wc-archive-products,Archive Products,woocommerce-elements-archive
-wc-categories,Product Categories,woocommerce-elements
-wc-elements,WooCommerce Pages,woocommerce-elements
-wc-products,Woo - Products-,woocommerce-elements
-wc-single-elements,Woo - Single Elements,woocommerce-elements-single
-woocommerce-archive-description,Archive Description,woocommerce-elements-archive
-woocommerce-archive-products,Archive Products (deprecated),woocommerce-elements-archive
-woocommerce-breadcrumb,WooCommerce Breadcrumbs,woocommerce-elements|woocommerce-elements-single
-woocommerce-cart,Cart,woocommerce-elements
-woocommerce-checkout-page,Checkout,woocommerce-elements
-woocommerce-menu-cart,Menu Cart,theme-elements|woocommerce-elements
-woocommerce-my-account,My Account,woocommerce-elements
-woocommerce-notices,WooCommerce Notices,woocommerce-elements
-woocommerce-product-add-to-cart,Add To Cart,woocommerce-elements-single
-woocommerce-product-additional-information,Additional Information,woocommerce-elements-single
-woocommerce-product-content,Product Content,woocommerce-elements-single
-woocommerce-product-data-tabs,Product Data Tabs,woocommerce-elements-single
-woocommerce-product-images,Product Images,woocommerce-elements-single
-woocommerce-product-meta,Product Meta,woocommerce-elements-single
-woocommerce-product-price,Product Price,woocommerce-elements-single
-woocommerce-product-rating,Product Rating,woocommerce-elements-single
-woocommerce-product-related,Product Related,woocommerce-elements-single
-woocommerce-product-short-description,Short Description,woocommerce-elements-single
-woocommerce-product-stock,Product Stock,woocommerce-elements-single
-woocommerce-product-title,Product Title,woocommerce-elements-single
-woocommerce-product-upsell,Upsells,woocommerce-elements-single
-woocommerce-products,Products,woocommerce-elements
-woocommerce-purchase-summary,Purchase Summary,woocommerce-elements
+widget,title,categories,measured_on,trust
+animated-headline,Animated Headline,pro-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+archive-posts,Archive Posts,theme-elements-archive,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+author-box,Author Box,theme-elements-single|theme-elements-archive,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+blockquote,Blockquote,pro-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+call-to-action,Call to Action,pro-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+code-highlight,Code Highlight,pro-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+contact-buttons-var-1,Multi Chat,general,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+contact-buttons-var-10,Interactive,general,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+contact-buttons-var-3,Info Button Box,general,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+contact-buttons-var-4,Vertical Links,general,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+contact-buttons-var-5,Classic,general,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+contact-buttons-var-6,Quick Access Bar,general,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+contact-buttons-var-7,Mobile Bar,general,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+contact-buttons-var-8,Resource Box,general,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+contact-buttons-var-9,Animated Classic,general,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+countdown,Countdown,pro-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+facebook-button,Facebook Button,pro-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+facebook-comments,Facebook Comments,pro-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+facebook-embed,Facebook Embed,pro-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+facebook-page,Facebook Page,pro-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+flip-box,Flip Box,pro-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+floating-bars-var-2,Ticker,general,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+floating-bars-var-3,Coupon,general,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+form,Form,pro-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+gallery,Gallery,pro-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+global,Global,pro-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+hotspot,Hotspot,pro-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+link-in-bio-var-2,Classic,link-in-bio,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+link-in-bio-var-3,Showcase,link-in-bio,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+link-in-bio-var-4,Links,link-in-bio,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+link-in-bio-var-5,Services,link-in-bio,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+link-in-bio-var-6,Portfolio Bio,link-in-bio,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+link-in-bio-var-7,Business Card,link-in-bio,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+login,Login,pro-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+loop-carousel,Loop Carousel,pro-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+loop-grid,Loop Grid,pro-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+lottie,Lottie,pro-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+media-carousel,Media Carousel,pro-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+nav-menu,WordPress Menu,pro-elements|theme-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+nested-carousel,Carousel,pro-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+off-canvas,Off-Canvas,pro-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+paypal-button,PayPal Button,pro-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+portfolio,Portfolio,pro-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+post-comments,Post Comments,theme-elements-single,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+post-info,Post Info,theme-elements-single,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+post-navigation,Post Navigation,theme-elements-single,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+posts,Posts,pro-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+price-list,Price List,pro-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+price-table,Price Table,pro-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+progress-tracker,Progress Tracker,pro-elements|theme-elements-single,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+reviews,Reviews,pro-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+search,Search,pro-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+search-form,Search Form,theme-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+share-buttons,Share Buttons,pro-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+sitemap,Sitemap,theme-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+slides,Slides,pro-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+stripe-button,Stripe Button,pro-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+table-of-contents,Table of Contents,pro-elements|theme-elements-single,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+taxonomy-filter,Taxonomy Filter,pro-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+template,Template,pro-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+testimonial-carousel,Testimonial Carousel,pro-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+theme-archive-title,Archive Title,theme-elements-archive,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+theme-page-title,Page Title,theme-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+theme-post-content,Post Content,theme-elements-single,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+theme-post-excerpt,Post Excerpt,theme-elements-single,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+theme-post-featured-image,Featured Image,theme-elements-single,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+theme-post-title,Post Title,theme-elements-single,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+theme-site-logo,Site Logo,theme-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+theme-site-title,Site Title,theme-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+video-playlist,Video Playlist,pro-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+wc-add-to-cart,Custom Add To Cart,woocommerce-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+wc-archive-products,Archive Products,woocommerce-elements-archive,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+wc-categories,Product Categories,woocommerce-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+wc-elements,WooCommerce Pages,woocommerce-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+wc-products,Woo - Products-,woocommerce-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+wc-single-elements,Woo - Single Elements,woocommerce-elements-single,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+woocommerce-archive-description,Archive Description,woocommerce-elements-archive,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+woocommerce-archive-products,Archive Products (deprecated),woocommerce-elements-archive,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+woocommerce-breadcrumb,WooCommerce Breadcrumbs,woocommerce-elements|woocommerce-elements-single,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+woocommerce-cart,Cart,woocommerce-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+woocommerce-checkout-page,Checkout,woocommerce-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+woocommerce-menu-cart,Menu Cart,theme-elements|woocommerce-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+woocommerce-my-account,My Account,woocommerce-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+woocommerce-notices,WooCommerce Notices,woocommerce-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+woocommerce-product-add-to-cart,Add To Cart,woocommerce-elements-single,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+woocommerce-product-additional-information,Additional Information,woocommerce-elements-single,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+woocommerce-product-content,Product Content,woocommerce-elements-single,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+woocommerce-product-data-tabs,Product Data Tabs,woocommerce-elements-single,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+woocommerce-product-images,Product Images,woocommerce-elements-single,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+woocommerce-product-meta,Product Meta,woocommerce-elements-single,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+woocommerce-product-price,Product Price,woocommerce-elements-single,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+woocommerce-product-rating,Product Rating,woocommerce-elements-single,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+woocommerce-product-related,Product Related,woocommerce-elements-single,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+woocommerce-product-short-description,Short Description,woocommerce-elements-single,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+woocommerce-product-stock,Product Stock,woocommerce-elements-single,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+woocommerce-product-title,Product Title,woocommerce-elements-single,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+woocommerce-product-upsell,Upsells,woocommerce-elements-single,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+woocommerce-products,Products,woocommerce-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured
+woocommerce-purchase-summary,Purchase Summary,woocommerce-elements,"Elementor 4.2.4 / Pro 4.2.3 live install, extracted 2026-09-12",measured

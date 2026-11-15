@@ -825,6 +825,11 @@ def main() -> int:
                     w_.writerow([name, e.get("title") or name,
                                  "|".join(e.get("categories", []))])
 
+    # ---- provenance: measured_on + trust on every main table ----------------
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from provenance import stamp
+    stamp(out, raw["meta"])
+
     # ---- report ------------------------------------------------------------
     total_rows = sum(w["controls_total"] for w in widgets.values()) + \
                  sum(e["controls_total"] for e in elements.values())
