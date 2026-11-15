@@ -27,6 +27,10 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+
+for _s in (sys.stdout, sys.stderr):  # cp950 consoles crash on non-ASCII output
+    if hasattr(_s, "reconfigure"):
+        _s.reconfigure(encoding="utf-8", errors="replace")
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -77,6 +81,81 @@ def emit(obj, as_json: bool, lines: list[str]) -> None:
         print(json.dumps(obj, ensure_ascii=False, indent=2))
     else:
         print("\n".join(lines))
+
+
+# ---------------------------------------------------------------------------
+# Chinese queries. data/terms-zh.csv maps a Chinese term to the English
+# needles Elementor's names and labels use (按鈕 -> button, 內距 -> padding).
+# ASCII queries pass through untouched, so existing behaviour is unchanged.
+# ---------------------------------------------------------------------------
+TERMS_PATH = HERE.parent / "data" / "terms-zh.csv"
+_STOP = set("的之和與及跟或在要")
+_terms: list[tuple[str, list[str]]] | None = None
+
+
+def terms() -> list[tuple[str, list[str]]]:
+    """(zh, [english needles]) pairs, longest Chinese term first."""
+    global _terms
+    if _terms is None:
+        import csv
+        _terms = []
+        if TERMS_PATH.exists():
+            with TERMS_PATH.open(encoding="utf-8", newline="") as f:
+                for r in csv.DictReader(f):
+                    if r.get("zh") and r.get("en"):
+                        _terms.append((r["zh"].lower(), r["en"].lower().split()))
+        _terms.sort(key=lambda t: -len(t[0]))
+    return _terms
+
+
+def _has_cjk(text: str) -> bool:
+    return any("\u3400" <= ch <= "\u9fff" or "\uf900" <= ch <= "\ufaff" for ch in text)
+
+
+def query_groups(q: str) -> list[list[str]]:
+    """A query as AND-groups of OR-needles. Unknown Chinese stays as its own group,
+    so it matches nothing rather than being silently dropped."""
+    q = q.lower().strip()
+    if not _has_cjk(q):
+        return [[q]]
+    groups: list[list[str]] = []
+    rest, i = "", 0
+
+    def flush(chunk: str) -> None:
+        for part in chunk.split():
+            if part and not all(ch in _STOP for ch in part):
+                groups.append([part])
+
+    while i < len(q):
+        for zh, en in terms():
+            if q.startswith(zh, i):
+                flush(rest)
+                rest = ""
+                groups.append([zh] + en)
+                i += len(zh)
+                break
+        else:
+            rest += q[i]
+            i += 1
+    flush(rest)
+    return groups or [[q]]
+
+
+def matches(q: str, hay: str) -> bool:
+    hay = hay.lower()
+    if q.lower() in hay:
+        return True
+    return all(any(n in hay for n in g) for g in query_groups(q))
+
+
+def no_match_hint(q: str | None, n: int) -> None:
+    """On zero hits for a Chinese query, say which words had no mapping (stderr only)."""
+    if n or not q or not _has_cjk(q):
+        return
+    unmapped = [g[0] for g in query_groups(q) if len(g) == 1 and _has_cjk(g[0])]
+    print(f"no match for {q!r}" + (f"; no English mapping for: {', '.join(unmapped)}" if unmapped else "")
+          + ". Retry in English, or add the term to data/terms-zh.csv. Still not found: "
+          "record it in data/pending.csv - do not guess.", file=sys.stderr)
 
 
 def tier_tag(t: str) -> str:
@@ -209,7 +288,7 @@ def cmd_widgets(a) -> None:
             continue
         cats = "|".join(w.get("categories", []))
         hay = f"{name} {w.get('title') or ''} {cats}".lower()
-        if a.grep and a.grep.lower() not in hay:
+        if a.grep and not matches(a.grep, hay):
             continue
         if a.requires and requires_tag(w).find(a.requires.lower()) < 0:
             continue
@@ -221,13 +300,14 @@ def cmd_widgets(a) -> None:
             "requires": w.get("requires"),
             "controls_own": w.get("controls_own", w.get("controls_total")),
         })
+    no_match_hint(a.grep, len(rows))
     lines = [f"{len(rows)} match  (Elementor {s['meta']['elementor_version']} / Pro {s['meta']['elementor_pro_version']})"]
     for r in rows:
         req = requires_tag(r)
         lines.append(f"  [{tier_tag(r['tier'])}] {r['name']:<30} {str(r['title'] or '')[:26]:<28} "
                      f"{r['controls_own']:>4} own" + (f"  {req}" if req else ""))
     lines.append("")
-    lines.append("Every widget also has the 210 shared Advanced-tab controls: el.py common")
+    lines.append(f"Every widget also has the {s['common_controls']['count']} shared Advanced-tab controls: el.py common")
     n_req = sum(1 for r in rows if r.get("requires"))
     if n_req:
         lines.append(f"{n_req} of these do not exist on every install - see the `needs` column.")
@@ -285,7 +365,7 @@ def cmd_widget(a) -> None:
     if a.section:
         ctrls = [c for c in ctrls if c.get("section") == a.section]
     if a.grep:
-        ctrls = [c for c in ctrls if a.grep.lower() in json.dumps(c, ensure_ascii=False).lower()]
+        ctrls = [c for c in ctrls if matches(a.grep, json.dumps(c, ensure_ascii=False))]
 
     secmap = {s["name"]: s for s in w.get("sections", [])}
     n_common = schema()["common_controls"]["count"]
@@ -333,6 +413,7 @@ def cmd_widget(a) -> None:
             lines.append(fmt_control(c, minimal=getattr(a, 'minimal', False)))
         lines.append("")
     if not ctrls:
+        no_match_hint(a.grep, 0)
         lines.append("(no controls match this filter)")
     emit({"widget": name, "tier": w["tier"], "controls": ctrls}, a.json, lines)
 
@@ -344,14 +425,15 @@ def cmd_search(a) -> None:
         if a.owner and owner != a.owner:
             continue
         for c in w["controls"]:
-            if q in c["name"].lower() or q in (c.get("label") or "").lower():
+            if matches(q, c["name"] + " " + (c.get("label") or "")):
                 hits.append((owner, w["tier"], c))
     for c in schema()["common_controls"]["controls"]:
         if a.owner:
             break
-        if q in c["name"].lower() or q in (c.get("label") or "").lower():
+        if matches(q, c["name"] + " " + (c.get("label") or "")):
             hits.append(("*ALL_WIDGETS*", "free", c))
 
+    no_match_hint(a.q, len(hits))
     lines = [f"{len(hits)} control(s) matching '{a.q}'"]
     shown = hits if a.all else hits[: a.limit]
     for owner, tier, c in shown:
@@ -454,7 +536,7 @@ def cmd_common(a) -> None:
     if a.section:
         ctrls = [c for c in ctrls if c.get("section") == a.section]
     if a.grep:
-        ctrls = [c for c in ctrls if a.grep.lower() in json.dumps(c, ensure_ascii=False).lower()]
+        ctrls = [c for c in ctrls if matches(a.grep, json.dumps(c, ensure_ascii=False))]
 
     lines = [
         f"{cc['count']} controls shared by every widget (Advanced tab).",
@@ -644,7 +726,7 @@ def cmd_page_settings(a) -> None:
         sys.exit(f"no page settings for document type {a.doc!r}")
     ctrls = ps["controls"]
     if a.grep:
-        ctrls = [c for c in ctrls if a.grep.lower() in json.dumps(c).lower()]
+        ctrls = [c for c in ctrls if matches(a.grep, json.dumps(c, ensure_ascii=False))]
     lines = [f"_elementor_page_settings on a {a.doc or 'wp-page'}  ({len(ctrls)} settings)",
              "written as ONE meta value: update_post_meta(id, '_elementor_page_settings', array)", ""]
     for c in ctrls:
@@ -668,7 +750,7 @@ def cmd_kit(a) -> None:
         if not ctrls:
             sys.exit(f"no such section. Sections: {', '.join(sorted(secs))}")
     if a.grep:
-        ctrls = [c for c in ctrls if a.grep.lower() in json.dumps(c).lower()]
+        ctrls = [c for c in ctrls if matches(a.grep, json.dumps(c, ensure_ascii=False))]
     lines = [f"Site Settings (the Kit)  ({len(ctrls)} shown / {len(ks['controls'])} total)",
              ks.get("note", ""), ""]
     if not a.section and not a.grep:
@@ -698,7 +780,7 @@ def cmd_tags(a) -> None:
             continue
         if a.group and t.get("group") != a.group:
             continue
-        if a.grep and a.grep.lower() not in json.dumps(t).lower():
+        if a.grep and not matches(a.grep, json.dumps(t, ensure_ascii=False)):
             continue
         rows.append(t)
     lines = [f"{len(rows)} dynamic tags  (ALL require Elementor Pro; the woocommerce "

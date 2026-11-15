@@ -31,6 +31,10 @@ import argparse
 import json
 import re
 import sys
+
+for _s in (sys.stdout, sys.stderr):  # cp950 consoles crash on non-ASCII output
+    if hasattr(_s, "reconfigure"):
+        _s.reconfigure(encoding="utf-8", errors="replace")
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent

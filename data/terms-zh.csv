@@ -1,0 +1,113 @@
+zh,en,note,source,trust
+按鈕,button,Button,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+容器,container,Container,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+區段,section,Section (legacy),https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+欄,column,Column / Columns,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+內距,padding,Padding,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+外距,margin,Margin,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+間距,gap,Gap,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+項目間距,space_between,Space Between,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+斷點,breakpoint,Breakpoints,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+回應式,responsive,Responsive,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+響應式,responsive,common Taiwanese alternative to 回應式,,inferred
+滑鼠移入,hover,Hover,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+懸停,hover,designer term decided by the user 2026-11-05 (shared with mosaic-headless); Elementor's own string is 滑鼠移入,,house-style
+行動裝置,mobile,Mobile,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+手機,mobile,colloquial for 行動裝置,,inferred
+平板,tablet,Tablet,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+桌面,desktop,Desktop,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+電腦版,desktop,colloquial for 桌面,,inferred
+標題,heading title,Heading,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+文字,text,Text,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+內容編輯器,text-editor,Text Editor,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+圖片,image,Image,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+圖示,icon,Icon,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+圖示框,icon-box,Icon Box,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+圖片方塊,image-box,Image Box,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+圖示清單,icon-list,Icon List,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+排版樣式,typography,Typography,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+字型,typography font,Font,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+字體,typography font,colloquial for 字型,,inferred
+字級,font_size,no Elementor string for Font Size in the free translation,,inferred
+行高,line_height,Line Height,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+背景,background,Background,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+漸層,gradient,Gradient,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+邊框,border,Border,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+框線圓角半徑,radius,Border Radius,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+圓角,radius,Elementor uses 圓角 for Corners/Rounded; designers use it for Border Radius,,inferred
+陰影,shadow,Shadow,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+方框陰影,box_shadow,Box Shadow,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+文字陰影,text_shadow,Text Shadow,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+寬度,width,Width,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+內容寬度,content_width,Content Width,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+全寬,full,Full Width,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+高度,height,Height,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+最小高度,min_height,Min Height,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+網格,grid,Grid,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+對齊,align,Alignment,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+內容對齊,justify_content,Justify Content,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+項目對齊,align_items,Align Items,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+置中,center,Center,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+方向,direction,Direction,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+換行,wrap,Wrap,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+色彩,color,Color,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+顏色,color,colloquial for 色彩,,inferred
+尺寸,size,Size,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+連結,link,Link,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+選單,menu,Menu,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+分頁,tabs,Tabs,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+摺疊面板,accordion,Accordion,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+切換,toggle,Toggle,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+輪播,carousel slides,Carousel,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+圖片輪播,image-carousel,Image Carousel,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+影片,video,Video,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+分隔線,divider,Divider,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+空白間隔,spacer,Spacer,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+表單,form,Form,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+推薦文,testimonial,Testimonial,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+社群圖示,social-icons,Social Icons,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+星級評分,star-rating,Star Rating,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+進度條,progress,Progress Bar,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+計數器,counter,Counter,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+警告,alert,Alert,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+基本圖庫,image-gallery,Basic Gallery,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+圖庫,gallery,Gallery is a Pro widget; Pro's translation is not on translate.wordpress.org,,inferred
+相簿,gallery,colloquial for 圖庫,,inferred
+倒數,countdown,Countdown is a Pro widget; Pro's translation is not on translate.wordpress.org,,inferred
+價格表,price-table,Price Table is a Pro widget; Pro's translation is not on translate.wordpress.org,,inferred
+地圖,map,Google Maps widget is google_maps,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+燈箱,lightbox,Lightbox,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+動態效果,motion_fx,Motion Effects (Pro),https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+固定,sticky,Sticky (Pro),https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+黏性,sticky,colloquial for 固定,,inferred
+動畫,animation,Animation,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+進場動畫,animation,Entrance Animation,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+滑鼠移入動畫,hover_animation,Hover Animation,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+旋轉,rotate,Rotate,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+變形,transform,Transform,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+疊加,overlay,Overlay,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+不透明度,opacity,Opacity,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+透明度,opacity,colloquial for 不透明度,,inferred
+位置,position,Position,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+隱藏,hide,Hide,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+可見度,hide,Visibility,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+自訂 CSS,custom_css,Custom CSS (Pro),https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+自訂CSS,custom_css,Custom CSS (Pro),https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+顯示條件,display_conditions,Display Conditions (Pro),https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+範本,template,Template,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+模板,template,colloquial for 範本,,inferred
+短代碼,shortcode,Shortcode,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+彈出視窗,popup,Popup (Pro),https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+全域,global,Global,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+全域色彩,global_colors,Global Colors (Site Settings / kit),https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+全域字型,global_typography,Global Fonts (Site Settings / kit),https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+網站設定,kit,Site Settings live on the Kit post: el.py kit,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+動態,dynamic,Dynamic (tags: el.py tags),https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+商品,product,Product (WooCommerce widgets),https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+購物車,cart,Cart widgets are Pro + WooCommerce; not in the free translation,,inferred
+結帳,checkout,Checkout widget is Pro + WooCommerce; not in the free translation,,inferred
+頁首,header,Header,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+頁尾,footer,Footer,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+版面配置,layout,Layout tab,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+樣式,style,Style tab,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented
+進階,advanced,Advanced tab,https://translate.wordpress.org/projects/wp-plugins/elementor/stable/zh-tw/default/,documented

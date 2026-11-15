@@ -17,6 +17,10 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+
+for _s in (sys.stdout, sys.stderr):  # cp950 consoles crash on non-ASCII output
+    if hasattr(_s, "reconfigure"):
+        _s.reconfigure(encoding="utf-8", errors="replace")
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
