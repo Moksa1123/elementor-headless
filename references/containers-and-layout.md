@@ -144,7 +144,7 @@ border, border radius, box shadow, shape dividers, responsive — is **free**.
 
 ## section and column: legacy
 
-`section` (290 controls) and `column` (262) predate the container. They still
+`section` (289 controls) and `column` (262) predate the container. They still
 render, and you will meet them in existing pages, but they cannot do flex or grid
 and Elementor is not investing in them. Build new pages with containers.
 

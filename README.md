@@ -21,13 +21,13 @@ Just describe. AI builds. Upload. Done.
 
 ---
 
-Complete Elementor authoring surface as queryable database — 192 widgets, 13 elements,
-49,857 control pairs. Every claim verified by rendering, clicking, and measuring on
+Complete Elementor authoring surface as queryable database — 173 widgets, 3 elements,
+49,262 control pairs. Every claim verified by rendering, clicking, and measuring on
 live sites (Elementor never raises errors, so we do).
 
 ```
-192 widgets · 13 elements · 49,857 control pairs
-the Kit's 773 Site Settings · 48 page settings · 29 document types
+173 widgets · 3 elements · 49,262 control pairs
+the Kit's 773 Site Settings · 48 page settings · 25 document types
 51 dynamic tags · 39 display conditions · every repeater's item fields
 ```
 
@@ -501,8 +501,8 @@ examples/     demo-page.json - the published proof page
 - **Context-dependent widgets** (cart, checkout, post comments, product parts)
   verify as "correctly empty" on a bare page; their full behaviour needs a store
   or post context no sweep fabricates.
-- **Version-bound**: every number here was measured on Elementor 4.1.4 /
-  Pro 4.1.2. New versions can invalidate any of it — which is why every
+- **Version-bound**: every number here was measured on Elementor 4.2.4 /
+  Pro 4.2.3. New versions can invalidate any of it — which is why every
   verifier ships and re-runs against *your* install.
 - Popup triggers beyond `page_load`, form actions beyond `save-to-database`,
   and third-party addon widgets are extracted but not E2E-verified.

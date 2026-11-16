@@ -254,6 +254,10 @@ class Provenance(unittest.TestCase):
             for k in ("date", "question", "why_not_found", "asked_by", "status"):
                 self.assertTrue(r.get(k), (k, r))
 
+    def test_no_site_data(self):
+        p = run("--check", tool="scrub-site-data.py")
+        self.assertEqual(p.returncode, 0, p.stdout + p.stderr)
+
     def test_stamp_is_idempotent(self):
         sys.path.insert(0, str(HERE))
         from provenance import stamp

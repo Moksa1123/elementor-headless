@@ -18,7 +18,7 @@ health checks, plugin audits or media cleanup.
 | | |
 |---|---|
 | Surface | Extracted from a live install: **Elementor 4.2.4 / Pro 4.2.3, extracted 2026-09-12**, every other plugin switched off per dump (four isolated dumps, see `## Maintenance`) |
-| Size | 173 widgets (74 free + 99 Pro) and 3 elements, 13227 stored controls plus 211 shared Advanced-tab controls. Current counts: `python tools/el.py stats` - do not quote numbers from memory |
+| Size | 173 widgets (74 free + 99 Pro) and 3 elements, 13226 stored controls plus 211 shared Advanced-tab controls. Current counts: `python tools/el.py stats` - do not quote numbers from memory |
 | Free / Pro | Measured: one dump with Pro, one with `wp --skip-plugins=elementor-pro`, diffed. Never inferred from how advanced a feature looks |
 | Rendered proof | CSS, class, browser, widget and hover sweeps ran on Elementor 4.1.4 / Pro 4.1.2 (2026-07-12) and are folded into the current build; controls new in 4.2.x have no rendered verdict yet. Detail: [verification-evidence.md](references/verification-evidence.md) |
 | Provenance columns | `controls.csv`, `common-controls.csv`, `widgets.csv`, `pro-only-*.csv` carry `measured_on` (version + date) and `trust` on every row. `terms-zh.csv` carries `source` + `trust` |

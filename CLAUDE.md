@@ -92,6 +92,7 @@ python tools/build-indexes.py iso-woo.json \
     --gated-dump  woocommerce=iso-pro.json \
     --verification data/control-verification.csv \
     --class-verification data/class-verification.csv --out data/
+python tools/scrub-site-data.py      # drop the theme's controls and the site's own values
 python tools/build-hotdata.py
 python tools/verify-schema.py iso-woo.json --free-dump iso-woofree.json   # must exit 0
 ```
@@ -238,10 +239,15 @@ paths, client names, or template/post IDs presented as if universal. Use
 placeholders: `user@your-wp-host.example.com`, `/path/to/wordpress`,
 `<template_id>`.
 
-`data/elementor-schema.json` is safe by construction: it is extracted from
-Elementor's own *class definitions* (control names, types, defaults), never from a
-site's content. Keep it that way — if the extractor ever starts capturing live
-`settings` values, that changes.
+`data/elementor-schema.json` is extracted from Elementor's own *class definitions*,
+but some of those definitions read the live site: the nav-menu and sidebar option
+lists, product category / brand ids, `pa_*` attribute taxonomies, the form's email
+defaults (admin email, blog name), the Kit's site name / favicon, the extraction
+post's title and image, and the site host in asset URLs. The active theme also
+registers controls (Blocksy: `blocksy_stretch_section`) - `--skip-plugins` does not
+isolate the theme. 1.1.0 shipped all of these. `tools/scrub-site-data.py` removes
+them and `test_elementor.py` fails if any come back; extend its rules when an
+extraction host brings a new one.
 
 The demo page URL was once the deliberate exception, published as the skill's
 proof. That decision was reversed: the URL now appears nowhere in the repo —

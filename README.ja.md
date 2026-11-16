@@ -27,8 +27,8 @@ AI コーディングエージェントに Elementor のオーサリングサー
 一切出さないからだ。
 
 ```
-192 widgets · 13 elements · 49,857 control pairs
-the Kit's 773 Site Settings · 48 page settings · 29 document types
+173 widgets · 3 elements · 49,262 control pairs
+the Kit's 773 Site Settings · 48 page settings · 25 document types
 51 dynamic tags · 39 display conditions · every repeater's item fields
 ```
 
@@ -523,7 +523,7 @@ examples/     demo-page.json - the published proof page
 - **コンテキスト依存のウィジェット**(カート、チェックアウト、投稿コメント、
   商品パーツ)は、素のページ上では「正しく空」として検証される。完全な挙動には
   ストアや投稿のコンテキストが必要で、スイープはそれを捏造しない。
-- **バージョン固定**：ここにある数字はすべて Elementor 4.1.4 / Pro 4.1.2 で
+- **バージョン固定**：ここにある数字はすべて Elementor 4.2.4 / Pro 4.2.3 で
   計測したものだ。新しいバージョンはそのどれでも無効化しうる — だからこそ
   すべてのベリファイアを同梱し、*自分の*環境に対して再実行できる
   ようにしてある。

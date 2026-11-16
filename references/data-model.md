@@ -65,7 +65,7 @@ before you write anything.
 
 ```
 container   the modern layout primitive — flex or grid   354 controls
-section     legacy, pre-3.6                              290 controls
+section     legacy, pre-3.6                              289 controls
 column      legacy, only valid inside a section          262 controls
 widget      a leaf; 192 kinds (82 free, 110 Pro)
 ```

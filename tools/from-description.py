@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import sys
 
 for _s in (sys.stdout, sys.stderr):  # cp950 consoles crash on non-ASCII output
@@ -25,6 +26,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 DATA_DIR = HERE.parent / "data"
+DEFAULT_MODEL = "claude-opus-5-5"
 
 # Try to import Claude SDK
 try:
@@ -83,7 +85,8 @@ User's description: {description}
 Generate the Elementor JSON for this page layout:"""
 
 
-def generate_from_description(description: str, api_key: str | None = None) -> str:
+def generate_from_description(description: str, api_key: str | None = None,
+                              model: str | None = None) -> str:
     """Generate Elementor JSON from natural language description."""
     if not api_key:
         api_key = os.environ.get("ANTHROPIC_API_KEY")
@@ -98,7 +101,7 @@ def generate_from_description(description: str, api_key: str | None = None) -> s
     prompt = ELEMENTOR_PROMPT.format(description=description)
 
     message = client.messages.create(
-        model="claude-opus-4-1",  # Use Opus for better reasoning
+        model=model or os.environ.get("ELEMENTOR_HEADLESS_MODEL") or DEFAULT_MODEL,
         max_tokens=4000,
         messages=[
             {
@@ -132,8 +135,6 @@ def generate_from_description(description: str, api_key: str | None = None) -> s
 
 
 def main():
-    import os
-
     p = argparse.ArgumentParser(
         description="Generate Elementor JSON from natural language",
         formatter_class=argparse.RawDescriptionHelpFormatter,
@@ -147,6 +148,7 @@ Examples:
     p.add_argument("description", help="description of the page layout")
     p.add_argument("--output", "-o", help="output JSON file")
     p.add_argument("--api-key", help="Anthropic API key (or set ANTHROPIC_API_KEY env var)")
+    p.add_argument("--model", help=f"Claude model id (or set ELEMENTOR_HEADLESS_MODEL; default {DEFAULT_MODEL})")
     p.add_argument("--validate", choices=["free", "pro"], metavar="TARGET",
                    help="with --output: run validate-page.py --target TARGET; exit 1 unless 0 errors")
 
@@ -154,7 +156,7 @@ Examples:
     if args.validate and not args.output:
         p.error("--validate needs --output")
 
-    json_str = generate_from_description(args.description, args.api_key)
+    json_str = generate_from_description(args.description, args.api_key, args.model)
 
     if args.output:
         output_path = Path(args.output)

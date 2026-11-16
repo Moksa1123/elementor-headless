@@ -1,6 +1,5 @@
 owner,control,type,device,legacy_value,expected_class,status,note
 section,animation_duration,select,,,animated-slow,verified,
-section,blocksy_stretch_section,switcher,,,ct-section-stretched,verified,
 section,column_position,select,,,elementor-section-items-stretch,verified,
 section,content_position,select,,,elementor-section-content-top,verified,
 section,height_inner,select,,,elementor-section-height-default,verified,

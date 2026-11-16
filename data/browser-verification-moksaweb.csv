@@ -681,7 +681,7 @@ batch-002.json,85cc7dc,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-85
 batch-002.json,85cc7dc,_mask_position,-webkit-mask-position,,20px 532px,.elementor-element-85cc7dc:not( .elementor-widget-image ),not-declared
 batch-002.json,85cc7dc,_mask_position_x,-webkit-mask-position-x,,20px,.elementor-element-85cc7dc:not( .elementor-widget-image ),not-declared
 batch-002.json,85cc7dc,_mask_position_y,-webkit-mask-position-y,,532px,.elementor-element-85cc7dc:not( .elementor-widget-image ),not-declared
-batch-002.json,85cc7dc,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-85cc7dc:not( .elementor-widget-image ),not-declared
+batch-002.json,85cc7dc,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-85cc7dc:not( .elementor-widget-image ),not-declared
 batch-002.json,85cc7dc,_mask_size,-webkit-mask-size,,740px,.elementor-element-85cc7dc:not( .elementor-widget-image ),not-declared
 batch-002.json,85cc7dc,_mask_size_scale,-webkit-mask-size,,740px,.elementor-element-85cc7dc:not( .elementor-widget-image ),not-declared
 batch-002.json,85cc7dc,_transform_scale_effect,--e-transform-scale,651,651,.elementor-element-85cc7dc,not-comparable
@@ -950,7 +950,7 @@ batch-002.json,86c9397,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-86
 batch-002.json,86c9397,_mask_position,-webkit-mask-position,,837px 624px,.elementor-element-86c9397:not( .elementor-widget-image ),not-declared
 batch-002.json,86c9397,_mask_position_x,-webkit-mask-position-x,,837px,.elementor-element-86c9397:not( .elementor-widget-image ),not-declared
 batch-002.json,86c9397,_mask_position_y,-webkit-mask-position-y,,624px,.elementor-element-86c9397:not( .elementor-widget-image ),not-declared
-batch-002.json,86c9397,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-86c9397:not( .elementor-widget-image ),not-declared
+batch-002.json,86c9397,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-86c9397:not( .elementor-widget-image ),not-declared
 batch-002.json,86c9397,_mask_size,-webkit-mask-size,,497px,.elementor-element-86c9397:not( .elementor-widget-image ),not-declared
 batch-002.json,86c9397,_mask_size_scale,-webkit-mask-size,,497px,.elementor-element-86c9397:not( .elementor-widget-image ),not-declared
 batch-002.json,86c9397,_transform_scale_effect,--e-transform-scale,103,103,.elementor-element-86c9397,not-comparable
@@ -1571,7 +1571,7 @@ batch-005.json,4770f09,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-47
 batch-005.json,4770f09,_mask_position,-webkit-mask-position,,748px 711px,.elementor-element-4770f09:not( .elementor-widget-image ),not-declared
 batch-005.json,4770f09,_mask_position_x,-webkit-mask-position-x,,748px,.elementor-element-4770f09:not( .elementor-widget-image ),not-declared
 batch-005.json,4770f09,_mask_position_y,-webkit-mask-position-y,,711px,.elementor-element-4770f09:not( .elementor-widget-image ),not-declared
-batch-005.json,4770f09,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-4770f09:not( .elementor-widget-image ),not-declared
+batch-005.json,4770f09,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-4770f09:not( .elementor-widget-image ),not-declared
 batch-005.json,4770f09,_mask_size,-webkit-mask-size,,266px,.elementor-element-4770f09:not( .elementor-widget-image ),not-declared
 batch-005.json,4770f09,_mask_size_scale,-webkit-mask-size,,266px,.elementor-element-4770f09:not( .elementor-widget-image ),not-declared
 batch-005.json,4770f09,_transform_scale_effect,--e-transform-scale,280,280,.elementor-element-4770f09,not-comparable
@@ -1730,7 +1730,7 @@ batch-005.json,5fa1841,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-5f
 batch-005.json,5fa1841,_mask_position,-webkit-mask-position,,207px 119px,.elementor-element-5fa1841.elementor-widget-image img,not-declared
 batch-005.json,5fa1841,_mask_position_x,-webkit-mask-position-x,,207px,.elementor-element-5fa1841.elementor-widget-image img,not-declared
 batch-005.json,5fa1841,_mask_position_y,-webkit-mask-position-y,,119px,.elementor-element-5fa1841.elementor-widget-image img,not-declared
-batch-005.json,5fa1841,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-5fa1841.elementor-widget-image img,not-declared
+batch-005.json,5fa1841,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-5fa1841.elementor-widget-image img,not-declared
 batch-005.json,5fa1841,_mask_size,-webkit-mask-size,,648px,.elementor-element-5fa1841.elementor-widget-image img,not-declared
 batch-005.json,5fa1841,_mask_size_scale,-webkit-mask-size,,648px,.elementor-element-5fa1841.elementor-widget-image img,not-declared
 batch-005.json,5fa1841,_transform_scale_effect,--e-transform-scale,75,75,.elementor-element-5fa1841,not-comparable
@@ -1900,7 +1900,7 @@ batch-006.json,a049f3d,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-a0
 batch-006.json,a049f3d,_mask_position,-webkit-mask-position,,825px 296px,.elementor-element-a049f3d:not( .elementor-widget-image ),not-declared
 batch-006.json,a049f3d,_mask_position_x,-webkit-mask-position-x,,825px,.elementor-element-a049f3d:not( .elementor-widget-image ),not-declared
 batch-006.json,a049f3d,_mask_position_y,-webkit-mask-position-y,,296px,.elementor-element-a049f3d:not( .elementor-widget-image ),not-declared
-batch-006.json,a049f3d,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-a049f3d:not( .elementor-widget-image ),not-declared
+batch-006.json,a049f3d,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-a049f3d:not( .elementor-widget-image ),not-declared
 batch-006.json,a049f3d,_mask_size,-webkit-mask-size,,944px,.elementor-element-a049f3d:not( .elementor-widget-image ),not-declared
 batch-006.json,a049f3d,_mask_size_scale,-webkit-mask-size,,944px,.elementor-element-a049f3d:not( .elementor-widget-image ),not-declared
 batch-006.json,a049f3d,_transform_scale_effect,--e-transform-scale,911,911,.elementor-element-a049f3d,not-comparable
@@ -2045,7 +2045,7 @@ batch-007.json,d42a102,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-d4
 batch-007.json,d42a102,_mask_position,-webkit-mask-position,,560px 211px,.elementor-element-d42a102:not( .elementor-widget-image ),not-declared
 batch-007.json,d42a102,_mask_position_x,-webkit-mask-position-x,,560px,.elementor-element-d42a102:not( .elementor-widget-image ),not-declared
 batch-007.json,d42a102,_mask_position_y,-webkit-mask-position-y,,211px,.elementor-element-d42a102:not( .elementor-widget-image ),not-declared
-batch-007.json,d42a102,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-d42a102:not( .elementor-widget-image ),not-declared
+batch-007.json,d42a102,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-d42a102:not( .elementor-widget-image ),not-declared
 batch-007.json,d42a102,_mask_size,-webkit-mask-size,,442px,.elementor-element-d42a102:not( .elementor-widget-image ),not-declared
 batch-007.json,d42a102,_mask_size_scale,-webkit-mask-size,,442px,.elementor-element-d42a102:not( .elementor-widget-image ),not-declared
 batch-007.json,d42a102,_transform_scale_effect,--e-transform-scale,806,806,.elementor-element-d42a102,not-comparable
@@ -2213,7 +2213,7 @@ batch-007.json,cd196bc,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-cd
 batch-007.json,cd196bc,_mask_position,-webkit-mask-position,,390px 634px,.elementor-element-cd196bc:not( .elementor-widget-image ),not-declared
 batch-007.json,cd196bc,_mask_position_x,-webkit-mask-position-x,,390px,.elementor-element-cd196bc:not( .elementor-widget-image ),not-declared
 batch-007.json,cd196bc,_mask_position_y,-webkit-mask-position-y,,634px,.elementor-element-cd196bc:not( .elementor-widget-image ),not-declared
-batch-007.json,cd196bc,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-cd196bc:not( .elementor-widget-image ),not-declared
+batch-007.json,cd196bc,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-cd196bc:not( .elementor-widget-image ),not-declared
 batch-007.json,cd196bc,_mask_size,-webkit-mask-size,,759px,.elementor-element-cd196bc:not( .elementor-widget-image ),not-declared
 batch-007.json,cd196bc,_mask_size_scale,-webkit-mask-size,,759px,.elementor-element-cd196bc:not( .elementor-widget-image ),not-declared
 batch-007.json,cd196bc,_transform_scale_effect,--e-transform-scale,701,701,.elementor-element-cd196bc,not-comparable
@@ -2387,7 +2387,7 @@ batch-008.json,0ef7043,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-0e
 batch-008.json,0ef7043,_mask_position,-webkit-mask-position,,833px 764px,.elementor-element-0ef7043:not( .elementor-widget-image ),not-declared
 batch-008.json,0ef7043,_mask_position_x,-webkit-mask-position-x,,833px,.elementor-element-0ef7043:not( .elementor-widget-image ),not-declared
 batch-008.json,0ef7043,_mask_position_y,-webkit-mask-position-y,,764px,.elementor-element-0ef7043:not( .elementor-widget-image ),not-declared
-batch-008.json,0ef7043,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-0ef7043:not( .elementor-widget-image ),not-declared
+batch-008.json,0ef7043,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-0ef7043:not( .elementor-widget-image ),not-declared
 batch-008.json,0ef7043,_mask_size,-webkit-mask-size,,90px,.elementor-element-0ef7043:not( .elementor-widget-image ),not-declared
 batch-008.json,0ef7043,_mask_size_scale,-webkit-mask-size,,90px,.elementor-element-0ef7043:not( .elementor-widget-image ),not-declared
 batch-008.json,0ef7043,_transform_scale_effect,--e-transform-scale,782,782,.elementor-element-0ef7043,not-comparable
@@ -2536,7 +2536,7 @@ batch-008.json,fa50e86,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-fa
 batch-008.json,fa50e86,_mask_position,-webkit-mask-position,,468px 404px,.elementor-element-fa50e86:not( .elementor-widget-image ),not-declared
 batch-008.json,fa50e86,_mask_position_x,-webkit-mask-position-x,,468px,.elementor-element-fa50e86:not( .elementor-widget-image ),not-declared
 batch-008.json,fa50e86,_mask_position_y,-webkit-mask-position-y,,404px,.elementor-element-fa50e86:not( .elementor-widget-image ),not-declared
-batch-008.json,fa50e86,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-fa50e86:not( .elementor-widget-image ),not-declared
+batch-008.json,fa50e86,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-fa50e86:not( .elementor-widget-image ),not-declared
 batch-008.json,fa50e86,_mask_size,-webkit-mask-size,,475px,.elementor-element-fa50e86:not( .elementor-widget-image ),not-declared
 batch-008.json,fa50e86,_mask_size_scale,-webkit-mask-size,,475px,.elementor-element-fa50e86:not( .elementor-widget-image ),not-declared
 batch-008.json,fa50e86,_transform_scale_effect,--e-transform-scale,577,577,.elementor-element-fa50e86,not-comparable
@@ -2711,7 +2711,7 @@ batch-009.json,abf5cef,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-ab
 batch-009.json,abf5cef,_mask_position,-webkit-mask-position,,617px 294px,.elementor-element-abf5cef:not( .elementor-widget-image ),not-declared
 batch-009.json,abf5cef,_mask_position_x,-webkit-mask-position-x,,617px,.elementor-element-abf5cef:not( .elementor-widget-image ),not-declared
 batch-009.json,abf5cef,_mask_position_y,-webkit-mask-position-y,,294px,.elementor-element-abf5cef:not( .elementor-widget-image ),not-declared
-batch-009.json,abf5cef,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-abf5cef:not( .elementor-widget-image ),not-declared
+batch-009.json,abf5cef,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-abf5cef:not( .elementor-widget-image ),not-declared
 batch-009.json,abf5cef,_mask_size,-webkit-mask-size,,480px,.elementor-element-abf5cef:not( .elementor-widget-image ),not-declared
 batch-009.json,abf5cef,_mask_size_scale,-webkit-mask-size,,480px,.elementor-element-abf5cef:not( .elementor-widget-image ),not-declared
 batch-009.json,abf5cef,_transform_scale_effect,--e-transform-scale,269,269,.elementor-element-abf5cef,not-comparable
@@ -2853,7 +2853,7 @@ batch-010.json,c6f98ca,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-c6
 batch-010.json,c6f98ca,_mask_position,-webkit-mask-position,,486px 501px,.elementor-element-c6f98ca:not( .elementor-widget-image ),not-declared
 batch-010.json,c6f98ca,_mask_position_x,-webkit-mask-position-x,,486px,.elementor-element-c6f98ca:not( .elementor-widget-image ),not-declared
 batch-010.json,c6f98ca,_mask_position_y,-webkit-mask-position-y,,501px,.elementor-element-c6f98ca:not( .elementor-widget-image ),not-declared
-batch-010.json,c6f98ca,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-c6f98ca:not( .elementor-widget-image ),not-declared
+batch-010.json,c6f98ca,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-c6f98ca:not( .elementor-widget-image ),not-declared
 batch-010.json,c6f98ca,_mask_size,-webkit-mask-size,,283px,.elementor-element-c6f98ca:not( .elementor-widget-image ),not-declared
 batch-010.json,c6f98ca,_mask_size_scale,-webkit-mask-size,,283px,.elementor-element-c6f98ca:not( .elementor-widget-image ),not-declared
 batch-010.json,c6f98ca,_transform_scale_effect,--e-transform-scale,917,917,.elementor-element-c6f98ca,not-comparable
@@ -3000,7 +3000,7 @@ batch-010.json,7e77731,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-7e
 batch-010.json,7e77731,_mask_position,-webkit-mask-position,,615px 643px,.elementor-element-7e77731:not( .elementor-widget-image ),not-declared
 batch-010.json,7e77731,_mask_position_x,-webkit-mask-position-x,,615px,.elementor-element-7e77731:not( .elementor-widget-image ),not-declared
 batch-010.json,7e77731,_mask_position_y,-webkit-mask-position-y,,643px,.elementor-element-7e77731:not( .elementor-widget-image ),not-declared
-batch-010.json,7e77731,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-7e77731:not( .elementor-widget-image ),not-declared
+batch-010.json,7e77731,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-7e77731:not( .elementor-widget-image ),not-declared
 batch-010.json,7e77731,_mask_size,-webkit-mask-size,,221px,.elementor-element-7e77731:not( .elementor-widget-image ),not-declared
 batch-010.json,7e77731,_mask_size_scale,-webkit-mask-size,,221px,.elementor-element-7e77731:not( .elementor-widget-image ),not-declared
 batch-010.json,7e77731,_transform_scale_effect,--e-transform-scale,662,662,.elementor-element-7e77731,not-comparable
@@ -3180,7 +3180,7 @@ batch-011.json,9d6a088,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-9d
 batch-011.json,9d6a088,_mask_position,-webkit-mask-position,,392px 966px,.elementor-element-9d6a088:not( .elementor-widget-image ),not-declared
 batch-011.json,9d6a088,_mask_position_x,-webkit-mask-position-x,,392px,.elementor-element-9d6a088:not( .elementor-widget-image ),not-declared
 batch-011.json,9d6a088,_mask_position_y,-webkit-mask-position-y,,966px,.elementor-element-9d6a088:not( .elementor-widget-image ),not-declared
-batch-011.json,9d6a088,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-9d6a088:not( .elementor-widget-image ),not-declared
+batch-011.json,9d6a088,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-9d6a088:not( .elementor-widget-image ),not-declared
 batch-011.json,9d6a088,_mask_size,-webkit-mask-size,,350px,.elementor-element-9d6a088:not( .elementor-widget-image ),not-declared
 batch-011.json,9d6a088,_mask_size_scale,-webkit-mask-size,,350px,.elementor-element-9d6a088:not( .elementor-widget-image ),not-declared
 batch-011.json,9d6a088,_transform_scale_effect,--e-transform-scale,126,126,.elementor-element-9d6a088,not-comparable
@@ -3330,7 +3330,7 @@ batch-011.json,52c9f77,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-52
 batch-011.json,52c9f77,_mask_position,-webkit-mask-position,,496px 330px,.elementor-element-52c9f77:not( .elementor-widget-image ),not-declared
 batch-011.json,52c9f77,_mask_position_x,-webkit-mask-position-x,,496px,.elementor-element-52c9f77:not( .elementor-widget-image ),not-declared
 batch-011.json,52c9f77,_mask_position_y,-webkit-mask-position-y,,330px,.elementor-element-52c9f77:not( .elementor-widget-image ),not-declared
-batch-011.json,52c9f77,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-52c9f77:not( .elementor-widget-image ),not-declared
+batch-011.json,52c9f77,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-52c9f77:not( .elementor-widget-image ),not-declared
 batch-011.json,52c9f77,_mask_size,-webkit-mask-size,,127px,.elementor-element-52c9f77:not( .elementor-widget-image ),not-declared
 batch-011.json,52c9f77,_mask_size_scale,-webkit-mask-size,,127px,.elementor-element-52c9f77:not( .elementor-widget-image ),not-declared
 batch-011.json,52c9f77,_transform_scale_effect,--e-transform-scale,678,678,.elementor-element-52c9f77,not-comparable
@@ -3814,7 +3814,7 @@ batch-013.json,b049d4c,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-b0
 batch-013.json,b049d4c,_mask_position,-webkit-mask-position,,454px 156px,.elementor-element-b049d4c:not( .elementor-widget-image ),not-declared
 batch-013.json,b049d4c,_mask_position_x,-webkit-mask-position-x,,454px,.elementor-element-b049d4c:not( .elementor-widget-image ),not-declared
 batch-013.json,b049d4c,_mask_position_y,-webkit-mask-position-y,,156px,.elementor-element-b049d4c:not( .elementor-widget-image ),not-declared
-batch-013.json,b049d4c,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-b049d4c:not( .elementor-widget-image ),not-declared
+batch-013.json,b049d4c,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-b049d4c:not( .elementor-widget-image ),not-declared
 batch-013.json,b049d4c,_mask_size,-webkit-mask-size,,615px,.elementor-element-b049d4c:not( .elementor-widget-image ),not-declared
 batch-013.json,b049d4c,_mask_size_scale,-webkit-mask-size,,615px,.elementor-element-b049d4c:not( .elementor-widget-image ),not-declared
 batch-013.json,b049d4c,_transform_scale_effect,--e-transform-scale,519,519,.elementor-element-b049d4c,not-comparable
@@ -3981,7 +3981,7 @@ batch-014.json,0994e53,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-09
 batch-014.json,0994e53,_mask_position,-webkit-mask-position,,497px 946px,.elementor-element-0994e53:not( .elementor-widget-image ),not-declared
 batch-014.json,0994e53,_mask_position_x,-webkit-mask-position-x,,497px,.elementor-element-0994e53:not( .elementor-widget-image ),not-declared
 batch-014.json,0994e53,_mask_position_y,-webkit-mask-position-y,,946px,.elementor-element-0994e53:not( .elementor-widget-image ),not-declared
-batch-014.json,0994e53,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-0994e53:not( .elementor-widget-image ),not-declared
+batch-014.json,0994e53,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-0994e53:not( .elementor-widget-image ),not-declared
 batch-014.json,0994e53,_mask_size,-webkit-mask-size,,489px,.elementor-element-0994e53:not( .elementor-widget-image ),not-declared
 batch-014.json,0994e53,_mask_size_scale,-webkit-mask-size,,489px,.elementor-element-0994e53:not( .elementor-widget-image ),not-declared
 batch-014.json,0994e53,_transform_scale_effect,--e-transform-scale,779,779,.elementor-element-0994e53,not-comparable
@@ -4142,7 +4142,7 @@ batch-014.json,6752f2d,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-67
 batch-014.json,6752f2d,_mask_position,-webkit-mask-position,,332px 662px,.elementor-element-6752f2d:not( .elementor-widget-image ),not-declared
 batch-014.json,6752f2d,_mask_position_x,-webkit-mask-position-x,,332px,.elementor-element-6752f2d:not( .elementor-widget-image ),not-declared
 batch-014.json,6752f2d,_mask_position_y,-webkit-mask-position-y,,662px,.elementor-element-6752f2d:not( .elementor-widget-image ),not-declared
-batch-014.json,6752f2d,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-6752f2d:not( .elementor-widget-image ),not-declared
+batch-014.json,6752f2d,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-6752f2d:not( .elementor-widget-image ),not-declared
 batch-014.json,6752f2d,_mask_size,-webkit-mask-size,,602px,.elementor-element-6752f2d:not( .elementor-widget-image ),not-declared
 batch-014.json,6752f2d,_mask_size_scale,-webkit-mask-size,,602px,.elementor-element-6752f2d:not( .elementor-widget-image ),not-declared
 batch-014.json,6752f2d,_transform_scale_effect,--e-transform-scale,490,490,.elementor-element-6752f2d,not-comparable
@@ -4312,7 +4312,7 @@ batch-015.json,b40cfb6,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-b4
 batch-015.json,b40cfb6,_mask_position,-webkit-mask-position,,69px 511px,.elementor-element-b40cfb6:not( .elementor-widget-image ),not-declared
 batch-015.json,b40cfb6,_mask_position_x,-webkit-mask-position-x,,69px,.elementor-element-b40cfb6:not( .elementor-widget-image ),not-declared
 batch-015.json,b40cfb6,_mask_position_y,-webkit-mask-position-y,,511px,.elementor-element-b40cfb6:not( .elementor-widget-image ),not-declared
-batch-015.json,b40cfb6,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-b40cfb6:not( .elementor-widget-image ),not-declared
+batch-015.json,b40cfb6,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-b40cfb6:not( .elementor-widget-image ),not-declared
 batch-015.json,b40cfb6,_mask_size,-webkit-mask-size,,691px,.elementor-element-b40cfb6:not( .elementor-widget-image ),not-declared
 batch-015.json,b40cfb6,_mask_size_scale,-webkit-mask-size,,691px,.elementor-element-b40cfb6:not( .elementor-widget-image ),not-declared
 batch-015.json,b40cfb6,_transform_scale_effect,--e-transform-scale,729,729,.elementor-element-b40cfb6,not-comparable
@@ -4480,7 +4480,7 @@ batch-016.json,333499a,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-33
 batch-016.json,333499a,_mask_position,-webkit-mask-position,,646px 789px,.elementor-element-333499a:not( .elementor-widget-image ),not-declared
 batch-016.json,333499a,_mask_position_x,-webkit-mask-position-x,,646px,.elementor-element-333499a:not( .elementor-widget-image ),not-declared
 batch-016.json,333499a,_mask_position_y,-webkit-mask-position-y,,789px,.elementor-element-333499a:not( .elementor-widget-image ),not-declared
-batch-016.json,333499a,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-333499a:not( .elementor-widget-image ),not-declared
+batch-016.json,333499a,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-333499a:not( .elementor-widget-image ),not-declared
 batch-016.json,333499a,_mask_size,-webkit-mask-size,,657px,.elementor-element-333499a:not( .elementor-widget-image ),not-declared
 batch-016.json,333499a,_mask_size_scale,-webkit-mask-size,,657px,.elementor-element-333499a:not( .elementor-widget-image ),not-declared
 batch-016.json,333499a,_transform_scale_effect,--e-transform-scale,316,316,.elementor-element-333499a,not-comparable
@@ -4654,7 +4654,7 @@ batch-016.json,bda3cdc,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-bd
 batch-016.json,bda3cdc,_mask_position,-webkit-mask-position,,382px 331px,.elementor-element-bda3cdc:not( .elementor-widget-image ),not-declared
 batch-016.json,bda3cdc,_mask_position_x,-webkit-mask-position-x,,382px,.elementor-element-bda3cdc:not( .elementor-widget-image ),not-declared
 batch-016.json,bda3cdc,_mask_position_y,-webkit-mask-position-y,,331px,.elementor-element-bda3cdc:not( .elementor-widget-image ),not-declared
-batch-016.json,bda3cdc,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-bda3cdc:not( .elementor-widget-image ),not-declared
+batch-016.json,bda3cdc,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-bda3cdc:not( .elementor-widget-image ),not-declared
 batch-016.json,bda3cdc,_mask_size,-webkit-mask-size,,123px,.elementor-element-bda3cdc:not( .elementor-widget-image ),not-declared
 batch-016.json,bda3cdc,_mask_size_scale,-webkit-mask-size,,123px,.elementor-element-bda3cdc:not( .elementor-widget-image ),not-declared
 batch-016.json,bda3cdc,_transform_scale_effect,--e-transform-scale,798,798,.elementor-element-bda3cdc,not-comparable
@@ -4824,7 +4824,7 @@ batch-017.json,2e699cd,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-2e
 batch-017.json,2e699cd,_mask_position,-webkit-mask-position,,524px 135px,.elementor-element-2e699cd:not( .elementor-widget-image ),not-declared
 batch-017.json,2e699cd,_mask_position_x,-webkit-mask-position-x,,524px,.elementor-element-2e699cd:not( .elementor-widget-image ),not-declared
 batch-017.json,2e699cd,_mask_position_y,-webkit-mask-position-y,,135px,.elementor-element-2e699cd:not( .elementor-widget-image ),not-declared
-batch-017.json,2e699cd,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-2e699cd:not( .elementor-widget-image ),not-declared
+batch-017.json,2e699cd,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-2e699cd:not( .elementor-widget-image ),not-declared
 batch-017.json,2e699cd,_mask_size,-webkit-mask-size,,296px,.elementor-element-2e699cd:not( .elementor-widget-image ),not-declared
 batch-017.json,2e699cd,_mask_size_scale,-webkit-mask-size,,296px,.elementor-element-2e699cd:not( .elementor-widget-image ),not-declared
 batch-017.json,2e699cd,_transform_scale_effect,--e-transform-scale,759,759,.elementor-element-2e699cd,not-comparable
@@ -4970,7 +4970,7 @@ batch-017.json,1cda971,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-1c
 batch-017.json,1cda971,_mask_position,-webkit-mask-position,,947px 146px,.elementor-element-1cda971:not( .elementor-widget-image ),not-declared
 batch-017.json,1cda971,_mask_position_x,-webkit-mask-position-x,,947px,.elementor-element-1cda971:not( .elementor-widget-image ),not-declared
 batch-017.json,1cda971,_mask_position_y,-webkit-mask-position-y,,146px,.elementor-element-1cda971:not( .elementor-widget-image ),not-declared
-batch-017.json,1cda971,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-1cda971:not( .elementor-widget-image ),not-declared
+batch-017.json,1cda971,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-1cda971:not( .elementor-widget-image ),not-declared
 batch-017.json,1cda971,_mask_size,-webkit-mask-size,,410px,.elementor-element-1cda971:not( .elementor-widget-image ),not-declared
 batch-017.json,1cda971,_mask_size_scale,-webkit-mask-size,,410px,.elementor-element-1cda971:not( .elementor-widget-image ),not-declared
 batch-017.json,1cda971,_transform_scale_effect,--e-transform-scale,386,386,.elementor-element-1cda971,not-comparable
@@ -5136,7 +5136,7 @@ batch-018.json,67095b4,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-67
 batch-018.json,67095b4,_mask_position,-webkit-mask-position,,289px 135px,.elementor-element-67095b4:not( .elementor-widget-image ),not-declared
 batch-018.json,67095b4,_mask_position_x,-webkit-mask-position-x,,289px,.elementor-element-67095b4:not( .elementor-widget-image ),not-declared
 batch-018.json,67095b4,_mask_position_y,-webkit-mask-position-y,,135px,.elementor-element-67095b4:not( .elementor-widget-image ),not-declared
-batch-018.json,67095b4,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-67095b4:not( .elementor-widget-image ),not-declared
+batch-018.json,67095b4,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-67095b4:not( .elementor-widget-image ),not-declared
 batch-018.json,67095b4,_mask_size,-webkit-mask-size,,913px,.elementor-element-67095b4:not( .elementor-widget-image ),not-declared
 batch-018.json,67095b4,_mask_size_scale,-webkit-mask-size,,913px,.elementor-element-67095b4:not( .elementor-widget-image ),not-declared
 batch-018.json,67095b4,_transform_scale_effect,--e-transform-scale,909,909,.elementor-element-67095b4,not-comparable
@@ -5268,7 +5268,7 @@ batch-019.json,9666020,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-96
 batch-019.json,9666020,_mask_position,-webkit-mask-position,,193px 954px,.elementor-element-9666020:not( .elementor-widget-image ),not-declared
 batch-019.json,9666020,_mask_position_x,-webkit-mask-position-x,,193px,.elementor-element-9666020:not( .elementor-widget-image ),not-declared
 batch-019.json,9666020,_mask_position_y,-webkit-mask-position-y,,954px,.elementor-element-9666020:not( .elementor-widget-image ),not-declared
-batch-019.json,9666020,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-9666020:not( .elementor-widget-image ),not-declared
+batch-019.json,9666020,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-9666020:not( .elementor-widget-image ),not-declared
 batch-019.json,9666020,_mask_size,-webkit-mask-size,,700px,.elementor-element-9666020:not( .elementor-widget-image ),not-declared
 batch-019.json,9666020,_mask_size_scale,-webkit-mask-size,,700px,.elementor-element-9666020:not( .elementor-widget-image ),not-declared
 batch-019.json,9666020,_transform_scale_effect,--e-transform-scale,438,438,.elementor-element-9666020,not-comparable
@@ -5936,7 +5936,7 @@ batch-022.json,fcda8d6,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-fc
 batch-022.json,fcda8d6,_mask_position,-webkit-mask-position,,15px 456px,.elementor-element-fcda8d6:not( .elementor-widget-image ),not-declared
 batch-022.json,fcda8d6,_mask_position_x,-webkit-mask-position-x,,15px,.elementor-element-fcda8d6:not( .elementor-widget-image ),not-declared
 batch-022.json,fcda8d6,_mask_position_y,-webkit-mask-position-y,,456px,.elementor-element-fcda8d6:not( .elementor-widget-image ),not-declared
-batch-022.json,fcda8d6,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-fcda8d6:not( .elementor-widget-image ),not-declared
+batch-022.json,fcda8d6,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-fcda8d6:not( .elementor-widget-image ),not-declared
 batch-022.json,fcda8d6,_mask_size,-webkit-mask-size,,173px,.elementor-element-fcda8d6:not( .elementor-widget-image ),not-declared
 batch-022.json,fcda8d6,_mask_size_scale,-webkit-mask-size,,173px,.elementor-element-fcda8d6:not( .elementor-widget-image ),not-declared
 batch-022.json,fcda8d6,_transform_scale_effect,--e-transform-scale,819,819,.elementor-element-fcda8d6,not-comparable
@@ -6072,7 +6072,7 @@ batch-022.json,8ec261a,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-8e
 batch-022.json,8ec261a,_mask_position,-webkit-mask-position,,661px 710px,.elementor-element-8ec261a:not( .elementor-widget-image ),not-declared
 batch-022.json,8ec261a,_mask_position_x,-webkit-mask-position-x,,661px,.elementor-element-8ec261a:not( .elementor-widget-image ),not-declared
 batch-022.json,8ec261a,_mask_position_y,-webkit-mask-position-y,,710px,.elementor-element-8ec261a:not( .elementor-widget-image ),not-declared
-batch-022.json,8ec261a,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-8ec261a:not( .elementor-widget-image ),not-declared
+batch-022.json,8ec261a,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-8ec261a:not( .elementor-widget-image ),not-declared
 batch-022.json,8ec261a,_mask_size,-webkit-mask-size,,500px,.elementor-element-8ec261a:not( .elementor-widget-image ),not-declared
 batch-022.json,8ec261a,_mask_size_scale,-webkit-mask-size,,500px,.elementor-element-8ec261a:not( .elementor-widget-image ),not-declared
 batch-022.json,8ec261a,_transform_scale_effect,--e-transform-scale,622,622,.elementor-element-8ec261a,not-comparable
@@ -6234,7 +6234,7 @@ batch-023.json,5a1baaf,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-5a
 batch-023.json,5a1baaf,_mask_position,-webkit-mask-position,,125px 125px,.elementor-element-5a1baaf:not( .elementor-widget-image ),not-declared
 batch-023.json,5a1baaf,_mask_position_x,-webkit-mask-position-x,,125px,.elementor-element-5a1baaf:not( .elementor-widget-image ),not-declared
 batch-023.json,5a1baaf,_mask_position_y,-webkit-mask-position-y,,125px,.elementor-element-5a1baaf:not( .elementor-widget-image ),not-declared
-batch-023.json,5a1baaf,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-5a1baaf:not( .elementor-widget-image ),not-declared
+batch-023.json,5a1baaf,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-5a1baaf:not( .elementor-widget-image ),not-declared
 batch-023.json,5a1baaf,_mask_size,-webkit-mask-size,,908px,.elementor-element-5a1baaf:not( .elementor-widget-image ),not-declared
 batch-023.json,5a1baaf,_mask_size_scale,-webkit-mask-size,,908px,.elementor-element-5a1baaf:not( .elementor-widget-image ),not-declared
 batch-023.json,5a1baaf,_transform_scale_effect,--e-transform-scale,51,51,.elementor-element-5a1baaf,not-comparable
@@ -6379,7 +6379,7 @@ batch-023.json,8f71311,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-8f
 batch-023.json,8f71311,_mask_position,-webkit-mask-position,,496px 97px,.elementor-element-8f71311.elementor-widget-image img,not-declared
 batch-023.json,8f71311,_mask_position_x,-webkit-mask-position-x,,496px,.elementor-element-8f71311.elementor-widget-image img,not-declared
 batch-023.json,8f71311,_mask_position_y,-webkit-mask-position-y,,97px,.elementor-element-8f71311.elementor-widget-image img,not-declared
-batch-023.json,8f71311,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-8f71311.elementor-widget-image img,not-declared
+batch-023.json,8f71311,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-8f71311.elementor-widget-image img,not-declared
 batch-023.json,8f71311,_mask_size,-webkit-mask-size,,285px,.elementor-element-8f71311.elementor-widget-image img,not-declared
 batch-023.json,8f71311,_mask_size_scale,-webkit-mask-size,,285px,.elementor-element-8f71311.elementor-widget-image img,not-declared
 batch-023.json,8f71311,_transform_scale_effect,--e-transform-scale,704,704,.elementor-element-8f71311,not-comparable
@@ -6536,7 +6536,7 @@ batch-024.json,58eddba,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-58
 batch-024.json,58eddba,_mask_position,-webkit-mask-position,,902px 962px,.elementor-element-58eddba:not( .elementor-widget-image ),not-declared
 batch-024.json,58eddba,_mask_position_x,-webkit-mask-position-x,,902px,.elementor-element-58eddba:not( .elementor-widget-image ),not-declared
 batch-024.json,58eddba,_mask_position_y,-webkit-mask-position-y,,962px,.elementor-element-58eddba:not( .elementor-widget-image ),not-declared
-batch-024.json,58eddba,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-58eddba:not( .elementor-widget-image ),not-declared
+batch-024.json,58eddba,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-58eddba:not( .elementor-widget-image ),not-declared
 batch-024.json,58eddba,_mask_size,-webkit-mask-size,,811px,.elementor-element-58eddba:not( .elementor-widget-image ),not-declared
 batch-024.json,58eddba,_mask_size_scale,-webkit-mask-size,,811px,.elementor-element-58eddba:not( .elementor-widget-image ),not-declared
 batch-024.json,58eddba,_transform_scale_effect,--e-transform-scale,809,809,.elementor-element-58eddba,not-comparable
@@ -6687,7 +6687,7 @@ batch-025.json,30bf1de,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-30
 batch-025.json,30bf1de,_mask_position,-webkit-mask-position,,959px 18px,.elementor-element-30bf1de:not( .elementor-widget-image ),not-declared
 batch-025.json,30bf1de,_mask_position_x,-webkit-mask-position-x,,959px,.elementor-element-30bf1de:not( .elementor-widget-image ),not-declared
 batch-025.json,30bf1de,_mask_position_y,-webkit-mask-position-y,,18px,.elementor-element-30bf1de:not( .elementor-widget-image ),not-declared
-batch-025.json,30bf1de,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-30bf1de:not( .elementor-widget-image ),not-declared
+batch-025.json,30bf1de,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-30bf1de:not( .elementor-widget-image ),not-declared
 batch-025.json,30bf1de,_mask_size,-webkit-mask-size,,345px,.elementor-element-30bf1de:not( .elementor-widget-image ),not-declared
 batch-025.json,30bf1de,_mask_size_scale,-webkit-mask-size,,345px,.elementor-element-30bf1de:not( .elementor-widget-image ),not-declared
 batch-025.json,30bf1de,_transform_scale_effect,--e-transform-scale,842,842,.elementor-element-30bf1de,not-comparable
@@ -6838,7 +6838,7 @@ batch-025.json,8b345d7,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-8b
 batch-025.json,8b345d7,_mask_position,-webkit-mask-position,,424px 27px,.elementor-element-8b345d7:not( .elementor-widget-image ),not-declared
 batch-025.json,8b345d7,_mask_position_x,-webkit-mask-position-x,,424px,.elementor-element-8b345d7:not( .elementor-widget-image ),not-declared
 batch-025.json,8b345d7,_mask_position_y,-webkit-mask-position-y,,27px,.elementor-element-8b345d7:not( .elementor-widget-image ),not-declared
-batch-025.json,8b345d7,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-8b345d7:not( .elementor-widget-image ),not-declared
+batch-025.json,8b345d7,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-8b345d7:not( .elementor-widget-image ),not-declared
 batch-025.json,8b345d7,_mask_size,-webkit-mask-size,,805px,.elementor-element-8b345d7:not( .elementor-widget-image ),not-declared
 batch-025.json,8b345d7,_mask_size_scale,-webkit-mask-size,,805px,.elementor-element-8b345d7:not( .elementor-widget-image ),not-declared
 batch-025.json,8b345d7,_transform_scale_effect,--e-transform-scale,363,363,.elementor-element-8b345d7,not-comparable
@@ -7131,7 +7131,7 @@ batch-026.json,a5cd317,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-a5
 batch-026.json,a5cd317,_mask_position,-webkit-mask-position,,481px 250px,.elementor-element-a5cd317:not( .elementor-widget-image ),not-declared
 batch-026.json,a5cd317,_mask_position_x,-webkit-mask-position-x,,481px,.elementor-element-a5cd317:not( .elementor-widget-image ),not-declared
 batch-026.json,a5cd317,_mask_position_y,-webkit-mask-position-y,,250px,.elementor-element-a5cd317:not( .elementor-widget-image ),not-declared
-batch-026.json,a5cd317,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-a5cd317:not( .elementor-widget-image ),not-declared
+batch-026.json,a5cd317,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-a5cd317:not( .elementor-widget-image ),not-declared
 batch-026.json,a5cd317,_mask_size,-webkit-mask-size,,19px,.elementor-element-a5cd317:not( .elementor-widget-image ),not-declared
 batch-026.json,a5cd317,_mask_size_scale,-webkit-mask-size,,19px,.elementor-element-a5cd317:not( .elementor-widget-image ),not-declared
 batch-026.json,a5cd317,_transform_scale_effect,--e-transform-scale,706,706,.elementor-element-a5cd317,not-comparable
@@ -7290,7 +7290,7 @@ batch-027.json,0eaa8f1,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-0e
 batch-027.json,0eaa8f1,_mask_position,-webkit-mask-position,,646px 95px,.elementor-element-0eaa8f1.elementor-widget-image img,not-declared
 batch-027.json,0eaa8f1,_mask_position_x,-webkit-mask-position-x,,646px,.elementor-element-0eaa8f1.elementor-widget-image img,not-declared
 batch-027.json,0eaa8f1,_mask_position_y,-webkit-mask-position-y,,95px,.elementor-element-0eaa8f1.elementor-widget-image img,not-declared
-batch-027.json,0eaa8f1,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-0eaa8f1.elementor-widget-image img,not-declared
+batch-027.json,0eaa8f1,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-0eaa8f1.elementor-widget-image img,not-declared
 batch-027.json,0eaa8f1,_mask_size,-webkit-mask-size,,418px,.elementor-element-0eaa8f1.elementor-widget-image img,not-declared
 batch-027.json,0eaa8f1,_mask_size_scale,-webkit-mask-size,,418px,.elementor-element-0eaa8f1.elementor-widget-image img,not-declared
 batch-027.json,0eaa8f1,_transform_scale_effect,--e-transform-scale,644,644,.elementor-element-0eaa8f1,not-comparable
@@ -8432,7 +8432,7 @@ batch-030.json,51d8eb2,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-51
 batch-030.json,51d8eb2,_mask_position,-webkit-mask-position,,910px 226px,.elementor-element-51d8eb2:not( .elementor-widget-image ),not-declared
 batch-030.json,51d8eb2,_mask_position_x,-webkit-mask-position-x,,910px,.elementor-element-51d8eb2:not( .elementor-widget-image ),not-declared
 batch-030.json,51d8eb2,_mask_position_y,-webkit-mask-position-y,,226px,.elementor-element-51d8eb2:not( .elementor-widget-image ),not-declared
-batch-030.json,51d8eb2,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-51d8eb2:not( .elementor-widget-image ),not-declared
+batch-030.json,51d8eb2,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-51d8eb2:not( .elementor-widget-image ),not-declared
 batch-030.json,51d8eb2,_mask_size,-webkit-mask-size,,516px,.elementor-element-51d8eb2:not( .elementor-widget-image ),not-declared
 batch-030.json,51d8eb2,_mask_size_scale,-webkit-mask-size,,516px,.elementor-element-51d8eb2:not( .elementor-widget-image ),not-declared
 batch-030.json,51d8eb2,_transform_scale_effect,--e-transform-scale,402,402,.elementor-element-51d8eb2,not-comparable
@@ -9294,7 +9294,7 @@ batch-033.json,e3acd2f,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-e3
 batch-033.json,e3acd2f,_mask_position,-webkit-mask-position,,882px 292px,.elementor-element-e3acd2f:not( .elementor-widget-image ),not-declared
 batch-033.json,e3acd2f,_mask_position_x,-webkit-mask-position-x,,882px,.elementor-element-e3acd2f:not( .elementor-widget-image ),not-declared
 batch-033.json,e3acd2f,_mask_position_y,-webkit-mask-position-y,,292px,.elementor-element-e3acd2f:not( .elementor-widget-image ),not-declared
-batch-033.json,e3acd2f,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-e3acd2f:not( .elementor-widget-image ),not-declared
+batch-033.json,e3acd2f,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-e3acd2f:not( .elementor-widget-image ),not-declared
 batch-033.json,e3acd2f,_mask_size,-webkit-mask-size,,869px,.elementor-element-e3acd2f:not( .elementor-widget-image ),not-declared
 batch-033.json,e3acd2f,_mask_size_scale,-webkit-mask-size,,869px,.elementor-element-e3acd2f:not( .elementor-widget-image ),not-declared
 batch-033.json,e3acd2f,_transform_scale_effect,--e-transform-scale,918,918,.elementor-element-e3acd2f,not-comparable
@@ -9564,7 +9564,7 @@ batch-033.json,d517ed7,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-d5
 batch-033.json,d517ed7,_mask_position,-webkit-mask-position,,362px 330px,.elementor-element-d517ed7:not( .elementor-widget-image ),not-declared
 batch-033.json,d517ed7,_mask_position_x,-webkit-mask-position-x,,362px,.elementor-element-d517ed7:not( .elementor-widget-image ),not-declared
 batch-033.json,d517ed7,_mask_position_y,-webkit-mask-position-y,,330px,.elementor-element-d517ed7:not( .elementor-widget-image ),not-declared
-batch-033.json,d517ed7,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-d517ed7:not( .elementor-widget-image ),not-declared
+batch-033.json,d517ed7,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-d517ed7:not( .elementor-widget-image ),not-declared
 batch-033.json,d517ed7,_mask_size,-webkit-mask-size,,383px,.elementor-element-d517ed7:not( .elementor-widget-image ),not-declared
 batch-033.json,d517ed7,_mask_size_scale,-webkit-mask-size,,383px,.elementor-element-d517ed7:not( .elementor-widget-image ),not-declared
 batch-033.json,d517ed7,_transform_scale_effect,--e-transform-scale,260,260,.elementor-element-d517ed7,not-comparable
@@ -9780,7 +9780,7 @@ batch-034.json,779851c,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-77
 batch-034.json,779851c,_mask_position,-webkit-mask-position,,588px 410px,.elementor-element-779851c:not( .elementor-widget-image ),not-declared
 batch-034.json,779851c,_mask_position_x,-webkit-mask-position-x,,588px,.elementor-element-779851c:not( .elementor-widget-image ),not-declared
 batch-034.json,779851c,_mask_position_y,-webkit-mask-position-y,,410px,.elementor-element-779851c:not( .elementor-widget-image ),not-declared
-batch-034.json,779851c,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-779851c:not( .elementor-widget-image ),not-declared
+batch-034.json,779851c,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-779851c:not( .elementor-widget-image ),not-declared
 batch-034.json,779851c,_mask_size,-webkit-mask-size,,872px,.elementor-element-779851c:not( .elementor-widget-image ),not-declared
 batch-034.json,779851c,_mask_size_scale,-webkit-mask-size,,872px,.elementor-element-779851c:not( .elementor-widget-image ),not-declared
 batch-034.json,779851c,_transform_scale_effect,--e-transform-scale,925,925,.elementor-element-779851c,not-comparable
@@ -10002,7 +10002,7 @@ batch-034.json,81fe66f,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-81
 batch-034.json,81fe66f,_mask_position,-webkit-mask-position,,309px 477px,.elementor-element-81fe66f:not( .elementor-widget-image ),not-declared
 batch-034.json,81fe66f,_mask_position_x,-webkit-mask-position-x,,309px,.elementor-element-81fe66f:not( .elementor-widget-image ),not-declared
 batch-034.json,81fe66f,_mask_position_y,-webkit-mask-position-y,,477px,.elementor-element-81fe66f:not( .elementor-widget-image ),not-declared
-batch-034.json,81fe66f,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-81fe66f:not( .elementor-widget-image ),not-declared
+batch-034.json,81fe66f,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-81fe66f:not( .elementor-widget-image ),not-declared
 batch-034.json,81fe66f,_mask_size,-webkit-mask-size,,595px,.elementor-element-81fe66f:not( .elementor-widget-image ),not-declared
 batch-034.json,81fe66f,_mask_size_scale,-webkit-mask-size,,595px,.elementor-element-81fe66f:not( .elementor-widget-image ),not-declared
 batch-034.json,81fe66f,_transform_scale_effect,--e-transform-scale,289,289,.elementor-element-81fe66f,not-comparable
@@ -10235,7 +10235,7 @@ batch-035.json,97192a9,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-97
 batch-035.json,97192a9,_mask_position,-webkit-mask-position,,874px 493px,.elementor-element-97192a9:not( .elementor-widget-image ),not-declared
 batch-035.json,97192a9,_mask_position_x,-webkit-mask-position-x,,874px,.elementor-element-97192a9:not( .elementor-widget-image ),not-declared
 batch-035.json,97192a9,_mask_position_y,-webkit-mask-position-y,,493px,.elementor-element-97192a9:not( .elementor-widget-image ),not-declared
-batch-035.json,97192a9,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-97192a9:not( .elementor-widget-image ),not-declared
+batch-035.json,97192a9,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-97192a9:not( .elementor-widget-image ),not-declared
 batch-035.json,97192a9,_mask_size,-webkit-mask-size,,96px,.elementor-element-97192a9:not( .elementor-widget-image ),not-declared
 batch-035.json,97192a9,_mask_size_scale,-webkit-mask-size,,96px,.elementor-element-97192a9:not( .elementor-widget-image ),not-declared
 batch-035.json,97192a9,_transform_scale_effect,--e-transform-scale,678,678,.elementor-element-97192a9,not-comparable
@@ -10421,7 +10421,7 @@ batch-036.json,2b162d7,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-2b
 batch-036.json,2b162d7,_mask_position,-webkit-mask-position,,98px 162px,.elementor-element-2b162d7:not( .elementor-widget-image ),not-declared
 batch-036.json,2b162d7,_mask_position_x,-webkit-mask-position-x,,98px,.elementor-element-2b162d7:not( .elementor-widget-image ),not-declared
 batch-036.json,2b162d7,_mask_position_y,-webkit-mask-position-y,,162px,.elementor-element-2b162d7:not( .elementor-widget-image ),not-declared
-batch-036.json,2b162d7,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-2b162d7:not( .elementor-widget-image ),not-declared
+batch-036.json,2b162d7,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-2b162d7:not( .elementor-widget-image ),not-declared
 batch-036.json,2b162d7,_mask_size,-webkit-mask-size,,108px,.elementor-element-2b162d7:not( .elementor-widget-image ),not-declared
 batch-036.json,2b162d7,_mask_size_scale,-webkit-mask-size,,108px,.elementor-element-2b162d7:not( .elementor-widget-image ),not-declared
 batch-036.json,2b162d7,_transform_scale_effect,--e-transform-scale,467,467,.elementor-element-2b162d7,not-comparable
@@ -10618,7 +10618,7 @@ batch-036.json,ceccaaf,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-ce
 batch-036.json,ceccaaf,_mask_position,-webkit-mask-position,,527px 712px,.elementor-element-ceccaaf:not( .elementor-widget-image ) .elementor-widget-container,not-declared
 batch-036.json,ceccaaf,_mask_position_x,-webkit-mask-position-x,,527px,.elementor-element-ceccaaf:not( .elementor-widget-image ) .elementor-widget-container,not-declared
 batch-036.json,ceccaaf,_mask_position_y,-webkit-mask-position-y,,712px,.elementor-element-ceccaaf:not( .elementor-widget-image ) .elementor-widget-container,not-declared
-batch-036.json,ceccaaf,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-ceccaaf:not( .elementor-widget-image ) .elementor-widget-container,not-declared
+batch-036.json,ceccaaf,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-ceccaaf:not( .elementor-widget-image ) .elementor-widget-container,not-declared
 batch-036.json,ceccaaf,_mask_size,-webkit-mask-size,,178px,.elementor-element-ceccaaf:not( .elementor-widget-image ) .elementor-widget-container,not-declared
 batch-036.json,ceccaaf,_mask_size_scale,-webkit-mask-size,,178px,.elementor-element-ceccaaf:not( .elementor-widget-image ) .elementor-widget-container,not-declared
 batch-036.json,ceccaaf,_transform_scale_effect,--e-transform-scale,351,351,.elementor-element-ceccaaf > .elementor-widget-container,not-comparable
@@ -10803,7 +10803,7 @@ batch-037.json,6b721b0,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-6b
 batch-037.json,6b721b0,_mask_position,-webkit-mask-position,,194px 355px,.elementor-element-6b721b0:not( .elementor-widget-image ),not-declared
 batch-037.json,6b721b0,_mask_position_x,-webkit-mask-position-x,,194px,.elementor-element-6b721b0:not( .elementor-widget-image ),not-declared
 batch-037.json,6b721b0,_mask_position_y,-webkit-mask-position-y,,355px,.elementor-element-6b721b0:not( .elementor-widget-image ),not-declared
-batch-037.json,6b721b0,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-6b721b0:not( .elementor-widget-image ),not-declared
+batch-037.json,6b721b0,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-6b721b0:not( .elementor-widget-image ),not-declared
 batch-037.json,6b721b0,_mask_size,-webkit-mask-size,,782px,.elementor-element-6b721b0:not( .elementor-widget-image ),not-declared
 batch-037.json,6b721b0,_mask_size_scale,-webkit-mask-size,,782px,.elementor-element-6b721b0:not( .elementor-widget-image ),not-declared
 batch-037.json,6b721b0,_transform_scale_effect,--e-transform-scale,863,863,.elementor-element-6b721b0,not-comparable
@@ -11071,7 +11071,7 @@ batch-037.json,38c9f22,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-38
 batch-037.json,38c9f22,_mask_position,-webkit-mask-position,,769px 563px,.elementor-element-38c9f22:not( .elementor-widget-image ),not-declared
 batch-037.json,38c9f22,_mask_position_x,-webkit-mask-position-x,,769px,.elementor-element-38c9f22:not( .elementor-widget-image ),not-declared
 batch-037.json,38c9f22,_mask_position_y,-webkit-mask-position-y,,563px,.elementor-element-38c9f22:not( .elementor-widget-image ),not-declared
-batch-037.json,38c9f22,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-38c9f22:not( .elementor-widget-image ),not-declared
+batch-037.json,38c9f22,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-38c9f22:not( .elementor-widget-image ),not-declared
 batch-037.json,38c9f22,_mask_size,-webkit-mask-size,,610px,.elementor-element-38c9f22:not( .elementor-widget-image ),not-declared
 batch-037.json,38c9f22,_mask_size_scale,-webkit-mask-size,,610px,.elementor-element-38c9f22:not( .elementor-widget-image ),not-declared
 batch-037.json,38c9f22,_transform_scale_effect,--e-transform-scale,241,241,.elementor-element-38c9f22,not-comparable
@@ -11355,7 +11355,7 @@ batch-038.json,229e091,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-22
 batch-038.json,229e091,_mask_position,-webkit-mask-position,,194px 17px,.elementor-element-229e091:not( .elementor-widget-image ),not-declared
 batch-038.json,229e091,_mask_position_x,-webkit-mask-position-x,,194px,.elementor-element-229e091:not( .elementor-widget-image ),not-declared
 batch-038.json,229e091,_mask_position_y,-webkit-mask-position-y,,17px,.elementor-element-229e091:not( .elementor-widget-image ),not-declared
-batch-038.json,229e091,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-229e091:not( .elementor-widget-image ),not-declared
+batch-038.json,229e091,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-229e091:not( .elementor-widget-image ),not-declared
 batch-038.json,229e091,_mask_size,-webkit-mask-size,,947px,.elementor-element-229e091:not( .elementor-widget-image ),not-declared
 batch-038.json,229e091,_mask_size_scale,-webkit-mask-size,,947px,.elementor-element-229e091:not( .elementor-widget-image ),not-declared
 batch-038.json,229e091,_transform_scale_effect,--e-transform-scale,834,834,.elementor-element-229e091,not-comparable
@@ -11644,7 +11644,7 @@ batch-039.json,08a434c,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-08
 batch-039.json,08a434c,_mask_position,-webkit-mask-position,,294px 295px,.elementor-element-08a434c:not( .elementor-widget-image ),not-declared
 batch-039.json,08a434c,_mask_position_x,-webkit-mask-position-x,,294px,.elementor-element-08a434c:not( .elementor-widget-image ),not-declared
 batch-039.json,08a434c,_mask_position_y,-webkit-mask-position-y,,295px,.elementor-element-08a434c:not( .elementor-widget-image ),not-declared
-batch-039.json,08a434c,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-08a434c:not( .elementor-widget-image ),not-declared
+batch-039.json,08a434c,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-08a434c:not( .elementor-widget-image ),not-declared
 batch-039.json,08a434c,_mask_size,-webkit-mask-size,,529px,.elementor-element-08a434c:not( .elementor-widget-image ),not-declared
 batch-039.json,08a434c,_mask_size_scale,-webkit-mask-size,,529px,.elementor-element-08a434c:not( .elementor-widget-image ),not-declared
 batch-039.json,08a434c,_transform_scale_effect,--e-transform-scale,920,920,.elementor-element-08a434c,not-comparable
@@ -11817,7 +11817,7 @@ batch-039.json,e339dd0,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-e3
 batch-039.json,e339dd0,_mask_position,-webkit-mask-position,,457px 445px,.elementor-element-e339dd0:not( .elementor-widget-image ),not-declared
 batch-039.json,e339dd0,_mask_position_x,-webkit-mask-position-x,,457px,.elementor-element-e339dd0:not( .elementor-widget-image ),not-declared
 batch-039.json,e339dd0,_mask_position_y,-webkit-mask-position-y,,445px,.elementor-element-e339dd0:not( .elementor-widget-image ),not-declared
-batch-039.json,e339dd0,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-e339dd0:not( .elementor-widget-image ),not-declared
+batch-039.json,e339dd0,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-e339dd0:not( .elementor-widget-image ),not-declared
 batch-039.json,e339dd0,_mask_size,-webkit-mask-size,,598px,.elementor-element-e339dd0:not( .elementor-widget-image ),not-declared
 batch-039.json,e339dd0,_mask_size_scale,-webkit-mask-size,,598px,.elementor-element-e339dd0:not( .elementor-widget-image ),not-declared
 batch-039.json,e339dd0,_transform_scale_effect,--e-transform-scale,756,756,.elementor-element-e339dd0,not-comparable
@@ -12019,7 +12019,7 @@ batch-040.json,6bbf67c,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-6b
 batch-040.json,6bbf67c,_mask_position,-webkit-mask-position,,544px 401px,.elementor-element-6bbf67c:not( .elementor-widget-image ),not-declared
 batch-040.json,6bbf67c,_mask_position_x,-webkit-mask-position-x,,544px,.elementor-element-6bbf67c:not( .elementor-widget-image ),not-declared
 batch-040.json,6bbf67c,_mask_position_y,-webkit-mask-position-y,,401px,.elementor-element-6bbf67c:not( .elementor-widget-image ),not-declared
-batch-040.json,6bbf67c,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-6bbf67c:not( .elementor-widget-image ),not-declared
+batch-040.json,6bbf67c,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-6bbf67c:not( .elementor-widget-image ),not-declared
 batch-040.json,6bbf67c,_mask_size,-webkit-mask-size,,479px,.elementor-element-6bbf67c:not( .elementor-widget-image ),not-declared
 batch-040.json,6bbf67c,_mask_size_scale,-webkit-mask-size,,479px,.elementor-element-6bbf67c:not( .elementor-widget-image ),not-declared
 batch-040.json,6bbf67c,_transform_scale_effect,--e-transform-scale,137,137,.elementor-element-6bbf67c,not-comparable
@@ -12221,7 +12221,7 @@ batch-040.json,2a058dd,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-2a
 batch-040.json,2a058dd,_mask_position,-webkit-mask-position,,878px 222px,.elementor-element-2a058dd:not( .elementor-widget-image ),not-declared
 batch-040.json,2a058dd,_mask_position_x,-webkit-mask-position-x,,878px,.elementor-element-2a058dd:not( .elementor-widget-image ),not-declared
 batch-040.json,2a058dd,_mask_position_y,-webkit-mask-position-y,,222px,.elementor-element-2a058dd:not( .elementor-widget-image ),not-declared
-batch-040.json,2a058dd,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-2a058dd:not( .elementor-widget-image ),not-declared
+batch-040.json,2a058dd,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-2a058dd:not( .elementor-widget-image ),not-declared
 batch-040.json,2a058dd,_mask_size,-webkit-mask-size,,632px,.elementor-element-2a058dd:not( .elementor-widget-image ),not-declared
 batch-040.json,2a058dd,_mask_size_scale,-webkit-mask-size,,632px,.elementor-element-2a058dd:not( .elementor-widget-image ),not-declared
 batch-040.json,2a058dd,_transform_scale_effect,--e-transform-scale,115,115,.elementor-element-2a058dd,not-comparable
@@ -12398,7 +12398,7 @@ batch-041.json,2cd8946,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-2c
 batch-041.json,2cd8946,_mask_position,-webkit-mask-position,,763px 178px,.elementor-element-2cd8946:not( .elementor-widget-image ),not-declared
 batch-041.json,2cd8946,_mask_position_x,-webkit-mask-position-x,,763px,.elementor-element-2cd8946:not( .elementor-widget-image ),not-declared
 batch-041.json,2cd8946,_mask_position_y,-webkit-mask-position-y,,178px,.elementor-element-2cd8946:not( .elementor-widget-image ),not-declared
-batch-041.json,2cd8946,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-2cd8946:not( .elementor-widget-image ),not-declared
+batch-041.json,2cd8946,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-2cd8946:not( .elementor-widget-image ),not-declared
 batch-041.json,2cd8946,_mask_size,-webkit-mask-size,,924px,.elementor-element-2cd8946:not( .elementor-widget-image ),not-declared
 batch-041.json,2cd8946,_mask_size_scale,-webkit-mask-size,,924px,.elementor-element-2cd8946:not( .elementor-widget-image ),not-declared
 batch-041.json,2cd8946,_transform_scale_effect,--e-transform-scale,460,460,.elementor-element-2cd8946,not-comparable
@@ -12577,7 +12577,7 @@ batch-042.json,4c560d1,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-4c
 batch-042.json,4c560d1,_mask_position,-webkit-mask-position,,718px 287px,.elementor-element-4c560d1:not( .elementor-widget-image ),not-declared
 batch-042.json,4c560d1,_mask_position_x,-webkit-mask-position-x,,718px,.elementor-element-4c560d1:not( .elementor-widget-image ),not-declared
 batch-042.json,4c560d1,_mask_position_y,-webkit-mask-position-y,,287px,.elementor-element-4c560d1:not( .elementor-widget-image ),not-declared
-batch-042.json,4c560d1,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-4c560d1:not( .elementor-widget-image ),not-declared
+batch-042.json,4c560d1,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-4c560d1:not( .elementor-widget-image ),not-declared
 batch-042.json,4c560d1,_mask_size,-webkit-mask-size,,131px,.elementor-element-4c560d1:not( .elementor-widget-image ),not-declared
 batch-042.json,4c560d1,_mask_size_scale,-webkit-mask-size,,131px,.elementor-element-4c560d1:not( .elementor-widget-image ),not-declared
 batch-042.json,4c560d1,_transform_scale_effect,--e-transform-scale,227,227,.elementor-element-4c560d1,not-comparable
@@ -12742,7 +12742,7 @@ batch-042.json,769bb09,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-76
 batch-042.json,769bb09,_mask_position,-webkit-mask-position,,124px 659px,.elementor-element-769bb09:not( .elementor-widget-image ),not-declared
 batch-042.json,769bb09,_mask_position_x,-webkit-mask-position-x,,124px,.elementor-element-769bb09:not( .elementor-widget-image ),not-declared
 batch-042.json,769bb09,_mask_position_y,-webkit-mask-position-y,,659px,.elementor-element-769bb09:not( .elementor-widget-image ),not-declared
-batch-042.json,769bb09,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-769bb09:not( .elementor-widget-image ),not-declared
+batch-042.json,769bb09,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-769bb09:not( .elementor-widget-image ),not-declared
 batch-042.json,769bb09,_mask_size,-webkit-mask-size,,674px,.elementor-element-769bb09:not( .elementor-widget-image ),not-declared
 batch-042.json,769bb09,_mask_size_scale,-webkit-mask-size,,674px,.elementor-element-769bb09:not( .elementor-widget-image ),not-declared
 batch-042.json,769bb09,_transform_scale_effect,--e-transform-scale,727,727,.elementor-element-769bb09,not-comparable
@@ -12919,7 +12919,7 @@ batch-043.json,b8c139b,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-b8
 batch-043.json,b8c139b,_mask_position,-webkit-mask-position,,543px 615px,.elementor-element-b8c139b:not( .elementor-widget-image ),not-declared
 batch-043.json,b8c139b,_mask_position_x,-webkit-mask-position-x,,543px,.elementor-element-b8c139b:not( .elementor-widget-image ),not-declared
 batch-043.json,b8c139b,_mask_position_y,-webkit-mask-position-y,,615px,.elementor-element-b8c139b:not( .elementor-widget-image ),not-declared
-batch-043.json,b8c139b,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-b8c139b:not( .elementor-widget-image ),not-declared
+batch-043.json,b8c139b,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-b8c139b:not( .elementor-widget-image ),not-declared
 batch-043.json,b8c139b,_mask_size,-webkit-mask-size,,720px,.elementor-element-b8c139b:not( .elementor-widget-image ),not-declared
 batch-043.json,b8c139b,_mask_size_scale,-webkit-mask-size,,720px,.elementor-element-b8c139b:not( .elementor-widget-image ),not-declared
 batch-043.json,b8c139b,_transform_scale_effect,--e-transform-scale,172,172,.elementor-element-b8c139b,not-comparable
@@ -13115,7 +13115,7 @@ batch-043.json,550677d,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-55
 batch-043.json,550677d,_mask_position,-webkit-mask-position,,716px 130px,.elementor-element-550677d:not( .elementor-widget-image ),not-declared
 batch-043.json,550677d,_mask_position_x,-webkit-mask-position-x,,716px,.elementor-element-550677d:not( .elementor-widget-image ),not-declared
 batch-043.json,550677d,_mask_position_y,-webkit-mask-position-y,,130px,.elementor-element-550677d:not( .elementor-widget-image ),not-declared
-batch-043.json,550677d,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-550677d:not( .elementor-widget-image ),not-declared
+batch-043.json,550677d,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-550677d:not( .elementor-widget-image ),not-declared
 batch-043.json,550677d,_mask_size,-webkit-mask-size,,956px,.elementor-element-550677d:not( .elementor-widget-image ),not-declared
 batch-043.json,550677d,_mask_size_scale,-webkit-mask-size,,956px,.elementor-element-550677d:not( .elementor-widget-image ),not-declared
 batch-043.json,550677d,_transform_scale_effect,--e-transform-scale,732,732,.elementor-element-550677d,not-comparable
@@ -13247,7 +13247,7 @@ batch-044.json,00a04d2,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-00
 batch-044.json,00a04d2,_mask_position,-webkit-mask-position,,172px 259px,.elementor-element-00a04d2:not( .elementor-widget-image ),not-declared
 batch-044.json,00a04d2,_mask_position_x,-webkit-mask-position-x,,172px,.elementor-element-00a04d2:not( .elementor-widget-image ),not-declared
 batch-044.json,00a04d2,_mask_position_y,-webkit-mask-position-y,,259px,.elementor-element-00a04d2:not( .elementor-widget-image ),not-declared
-batch-044.json,00a04d2,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-00a04d2:not( .elementor-widget-image ),not-declared
+batch-044.json,00a04d2,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-00a04d2:not( .elementor-widget-image ),not-declared
 batch-044.json,00a04d2,_mask_size,-webkit-mask-size,,271px,.elementor-element-00a04d2:not( .elementor-widget-image ),not-declared
 batch-044.json,00a04d2,_mask_size_scale,-webkit-mask-size,,271px,.elementor-element-00a04d2:not( .elementor-widget-image ),not-declared
 batch-044.json,00a04d2,_transform_scale_effect,--e-transform-scale,547,547,.elementor-element-00a04d2,not-comparable
@@ -13416,7 +13416,7 @@ batch-045.json,0b409b9,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-0b
 batch-045.json,0b409b9,_mask_position,-webkit-mask-position,,322px 460px,.elementor-element-0b409b9:not( .elementor-widget-image ),not-declared
 batch-045.json,0b409b9,_mask_position_x,-webkit-mask-position-x,,322px,.elementor-element-0b409b9:not( .elementor-widget-image ),not-declared
 batch-045.json,0b409b9,_mask_position_y,-webkit-mask-position-y,,460px,.elementor-element-0b409b9:not( .elementor-widget-image ),not-declared
-batch-045.json,0b409b9,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-0b409b9:not( .elementor-widget-image ),not-declared
+batch-045.json,0b409b9,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-0b409b9:not( .elementor-widget-image ),not-declared
 batch-045.json,0b409b9,_mask_size,-webkit-mask-size,,506px,.elementor-element-0b409b9:not( .elementor-widget-image ),not-declared
 batch-045.json,0b409b9,_mask_size_scale,-webkit-mask-size,,506px,.elementor-element-0b409b9:not( .elementor-widget-image ),not-declared
 batch-045.json,0b409b9,_transform_scale_effect,--e-transform-scale,212,212,.elementor-element-0b409b9,not-comparable
@@ -13573,7 +13573,7 @@ batch-045.json,0e0612b,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-0e
 batch-045.json,0e0612b,_mask_position,-webkit-mask-position,,109px 706px,.elementor-element-0e0612b:not( .elementor-widget-image ),not-declared
 batch-045.json,0e0612b,_mask_position_x,-webkit-mask-position-x,,109px,.elementor-element-0e0612b:not( .elementor-widget-image ),not-declared
 batch-045.json,0e0612b,_mask_position_y,-webkit-mask-position-y,,706px,.elementor-element-0e0612b:not( .elementor-widget-image ),not-declared
-batch-045.json,0e0612b,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-0e0612b:not( .elementor-widget-image ),not-declared
+batch-045.json,0e0612b,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-0e0612b:not( .elementor-widget-image ),not-declared
 batch-045.json,0e0612b,_mask_size,-webkit-mask-size,,671px,.elementor-element-0e0612b:not( .elementor-widget-image ),not-declared
 batch-045.json,0e0612b,_mask_size_scale,-webkit-mask-size,,671px,.elementor-element-0e0612b:not( .elementor-widget-image ),not-declared
 batch-045.json,0e0612b,_transform_scale_effect,--e-transform-scale,81,81,.elementor-element-0e0612b,not-comparable
@@ -13732,7 +13732,7 @@ batch-046.json,c5a2c7d,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-c5
 batch-046.json,c5a2c7d,_mask_position,-webkit-mask-position,,99px 725px,.elementor-element-c5a2c7d:not( .elementor-widget-image ),not-declared
 batch-046.json,c5a2c7d,_mask_position_x,-webkit-mask-position-x,,99px,.elementor-element-c5a2c7d:not( .elementor-widget-image ),not-declared
 batch-046.json,c5a2c7d,_mask_position_y,-webkit-mask-position-y,,725px,.elementor-element-c5a2c7d:not( .elementor-widget-image ),not-declared
-batch-046.json,c5a2c7d,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-c5a2c7d:not( .elementor-widget-image ),not-declared
+batch-046.json,c5a2c7d,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-c5a2c7d:not( .elementor-widget-image ),not-declared
 batch-046.json,c5a2c7d,_mask_size,-webkit-mask-size,,305px,.elementor-element-c5a2c7d:not( .elementor-widget-image ),not-declared
 batch-046.json,c5a2c7d,_mask_size_scale,-webkit-mask-size,,305px,.elementor-element-c5a2c7d:not( .elementor-widget-image ),not-declared
 batch-046.json,c5a2c7d,_transform_scale_effect,--e-transform-scale,216,216,.elementor-element-c5a2c7d,not-comparable
@@ -13919,7 +13919,7 @@ batch-046.json,4f87f2f,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-4f
 batch-046.json,4f87f2f,_mask_position,-webkit-mask-position,,431px 337px,.elementor-element-4f87f2f:not( .elementor-widget-image ),not-declared
 batch-046.json,4f87f2f,_mask_position_x,-webkit-mask-position-x,,431px,.elementor-element-4f87f2f:not( .elementor-widget-image ),not-declared
 batch-046.json,4f87f2f,_mask_position_y,-webkit-mask-position-y,,337px,.elementor-element-4f87f2f:not( .elementor-widget-image ),not-declared
-batch-046.json,4f87f2f,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-4f87f2f:not( .elementor-widget-image ),not-declared
+batch-046.json,4f87f2f,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-4f87f2f:not( .elementor-widget-image ),not-declared
 batch-046.json,4f87f2f,_mask_size,-webkit-mask-size,,782px,.elementor-element-4f87f2f:not( .elementor-widget-image ),not-declared
 batch-046.json,4f87f2f,_mask_size_scale,-webkit-mask-size,,782px,.elementor-element-4f87f2f:not( .elementor-widget-image ),not-declared
 batch-046.json,4f87f2f,_transform_scale_effect,--e-transform-scale,592,592,.elementor-element-4f87f2f,not-comparable
@@ -14070,7 +14070,7 @@ batch-047.json,22e8d6e,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-22
 batch-047.json,22e8d6e,_mask_position,-webkit-mask-position,,862px 779px,.elementor-element-22e8d6e:not( .elementor-widget-image ),not-declared
 batch-047.json,22e8d6e,_mask_position_x,-webkit-mask-position-x,,862px,.elementor-element-22e8d6e:not( .elementor-widget-image ),not-declared
 batch-047.json,22e8d6e,_mask_position_y,-webkit-mask-position-y,,779px,.elementor-element-22e8d6e:not( .elementor-widget-image ),not-declared
-batch-047.json,22e8d6e,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-22e8d6e:not( .elementor-widget-image ),not-declared
+batch-047.json,22e8d6e,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-22e8d6e:not( .elementor-widget-image ),not-declared
 batch-047.json,22e8d6e,_mask_size,-webkit-mask-size,,632px,.elementor-element-22e8d6e:not( .elementor-widget-image ),not-declared
 batch-047.json,22e8d6e,_mask_size_scale,-webkit-mask-size,,632px,.elementor-element-22e8d6e:not( .elementor-widget-image ),not-declared
 batch-047.json,22e8d6e,_transform_scale_effect,--e-transform-scale,336,336,.elementor-element-22e8d6e,not-comparable
@@ -14202,7 +14202,7 @@ batch-048.json,230e297,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-23
 batch-048.json,230e297,_mask_position,-webkit-mask-position,,532px 226px,.elementor-element-230e297:not( .elementor-widget-image ),not-declared
 batch-048.json,230e297,_mask_position_x,-webkit-mask-position-x,,532px,.elementor-element-230e297:not( .elementor-widget-image ),not-declared
 batch-048.json,230e297,_mask_position_y,-webkit-mask-position-y,,226px,.elementor-element-230e297:not( .elementor-widget-image ),not-declared
-batch-048.json,230e297,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-230e297:not( .elementor-widget-image ),not-declared
+batch-048.json,230e297,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-230e297:not( .elementor-widget-image ),not-declared
 batch-048.json,230e297,_mask_size,-webkit-mask-size,,528px,.elementor-element-230e297:not( .elementor-widget-image ),not-declared
 batch-048.json,230e297,_mask_size_scale,-webkit-mask-size,,528px,.elementor-element-230e297:not( .elementor-widget-image ),not-declared
 batch-048.json,230e297,_transform_scale_effect,--e-transform-scale,448,448,.elementor-element-230e297,not-comparable
@@ -14334,7 +14334,7 @@ batch-048.json,ff2737c,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-ff
 batch-048.json,ff2737c,_mask_position,-webkit-mask-position,,425px 694px,.elementor-element-ff2737c:not( .elementor-widget-image ),not-declared
 batch-048.json,ff2737c,_mask_position_x,-webkit-mask-position-x,,425px,.elementor-element-ff2737c:not( .elementor-widget-image ),not-declared
 batch-048.json,ff2737c,_mask_position_y,-webkit-mask-position-y,,694px,.elementor-element-ff2737c:not( .elementor-widget-image ),not-declared
-batch-048.json,ff2737c,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-ff2737c:not( .elementor-widget-image ),not-declared
+batch-048.json,ff2737c,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-ff2737c:not( .elementor-widget-image ),not-declared
 batch-048.json,ff2737c,_mask_size,-webkit-mask-size,,398px,.elementor-element-ff2737c:not( .elementor-widget-image ),not-declared
 batch-048.json,ff2737c,_mask_size_scale,-webkit-mask-size,,398px,.elementor-element-ff2737c:not( .elementor-widget-image ),not-declared
 batch-048.json,ff2737c,_transform_scale_effect,--e-transform-scale,869,869,.elementor-element-ff2737c,not-comparable
@@ -14466,7 +14466,7 @@ batch-049.json,f73d337,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-f7
 batch-049.json,f73d337,_mask_position,-webkit-mask-position,,980px 35px,.elementor-element-f73d337:not( .elementor-widget-image ),not-declared
 batch-049.json,f73d337,_mask_position_x,-webkit-mask-position-x,,980px,.elementor-element-f73d337:not( .elementor-widget-image ),not-declared
 batch-049.json,f73d337,_mask_position_y,-webkit-mask-position-y,,35px,.elementor-element-f73d337:not( .elementor-widget-image ),not-declared
-batch-049.json,f73d337,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-f73d337:not( .elementor-widget-image ),not-declared
+batch-049.json,f73d337,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-f73d337:not( .elementor-widget-image ),not-declared
 batch-049.json,f73d337,_mask_size,-webkit-mask-size,,708px,.elementor-element-f73d337:not( .elementor-widget-image ),not-declared
 batch-049.json,f73d337,_mask_size_scale,-webkit-mask-size,,708px,.elementor-element-f73d337:not( .elementor-widget-image ),not-declared
 batch-049.json,f73d337,_transform_scale_effect,--e-transform-scale,525,525,.elementor-element-f73d337,not-comparable
@@ -14751,7 +14751,7 @@ batch-050.json,3abdd13,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-3a
 batch-050.json,3abdd13,_mask_position,-webkit-mask-position,,480px 476px,.elementor-element-3abdd13:not( .elementor-widget-image ),not-declared
 batch-050.json,3abdd13,_mask_position_x,-webkit-mask-position-x,,480px,.elementor-element-3abdd13:not( .elementor-widget-image ),not-declared
 batch-050.json,3abdd13,_mask_position_y,-webkit-mask-position-y,,476px,.elementor-element-3abdd13:not( .elementor-widget-image ),not-declared
-batch-050.json,3abdd13,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-3abdd13:not( .elementor-widget-image ),not-declared
+batch-050.json,3abdd13,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-3abdd13:not( .elementor-widget-image ),not-declared
 batch-050.json,3abdd13,_mask_size,-webkit-mask-size,,23px,.elementor-element-3abdd13:not( .elementor-widget-image ),not-declared
 batch-050.json,3abdd13,_mask_size_scale,-webkit-mask-size,,23px,.elementor-element-3abdd13:not( .elementor-widget-image ),not-declared
 batch-050.json,3abdd13,_transform_scale_effect,--e-transform-scale,769,769,.elementor-element-3abdd13,not-comparable
@@ -14885,7 +14885,7 @@ batch-051.json,d806ee0,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-d8
 batch-051.json,d806ee0,_mask_position,-webkit-mask-position,,109px 272px,.elementor-element-d806ee0:not( .elementor-widget-image ),not-declared
 batch-051.json,d806ee0,_mask_position_x,-webkit-mask-position-x,,109px,.elementor-element-d806ee0:not( .elementor-widget-image ),not-declared
 batch-051.json,d806ee0,_mask_position_y,-webkit-mask-position-y,,272px,.elementor-element-d806ee0:not( .elementor-widget-image ),not-declared
-batch-051.json,d806ee0,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-d806ee0:not( .elementor-widget-image ),not-declared
+batch-051.json,d806ee0,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-d806ee0:not( .elementor-widget-image ),not-declared
 batch-051.json,d806ee0,_mask_size,-webkit-mask-size,,42px,.elementor-element-d806ee0:not( .elementor-widget-image ),not-declared
 batch-051.json,d806ee0,_mask_size_scale,-webkit-mask-size,,42px,.elementor-element-d806ee0:not( .elementor-widget-image ),not-declared
 batch-051.json,d806ee0,_transform_scale_effect,--e-transform-scale,537,537,.elementor-element-d806ee0,not-comparable
@@ -15160,7 +15160,7 @@ batch-051.json,668d196,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-66
 batch-051.json,668d196,_mask_position,-webkit-mask-position,,393px 667px,.elementor-element-668d196:not( .elementor-widget-image ),not-declared
 batch-051.json,668d196,_mask_position_x,-webkit-mask-position-x,,393px,.elementor-element-668d196:not( .elementor-widget-image ),not-declared
 batch-051.json,668d196,_mask_position_y,-webkit-mask-position-y,,667px,.elementor-element-668d196:not( .elementor-widget-image ),not-declared
-batch-051.json,668d196,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-668d196:not( .elementor-widget-image ),not-declared
+batch-051.json,668d196,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-668d196:not( .elementor-widget-image ),not-declared
 batch-051.json,668d196,_mask_size,-webkit-mask-size,,557px,.elementor-element-668d196:not( .elementor-widget-image ),not-declared
 batch-051.json,668d196,_mask_size_scale,-webkit-mask-size,,557px,.elementor-element-668d196:not( .elementor-widget-image ),not-declared
 batch-051.json,668d196,_transform_scale_effect,--e-transform-scale,945,945,.elementor-element-668d196,not-comparable
@@ -15339,7 +15339,7 @@ batch-052.json,c2264a7,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-c2
 batch-052.json,c2264a7,_mask_position,-webkit-mask-position,,631px 622px,.elementor-element-c2264a7:not( .elementor-widget-image ),not-declared
 batch-052.json,c2264a7,_mask_position_x,-webkit-mask-position-x,,631px,.elementor-element-c2264a7:not( .elementor-widget-image ),not-declared
 batch-052.json,c2264a7,_mask_position_y,-webkit-mask-position-y,,622px,.elementor-element-c2264a7:not( .elementor-widget-image ),not-declared
-batch-052.json,c2264a7,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-c2264a7:not( .elementor-widget-image ),not-declared
+batch-052.json,c2264a7,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-c2264a7:not( .elementor-widget-image ),not-declared
 batch-052.json,c2264a7,_mask_size,-webkit-mask-size,,322px,.elementor-element-c2264a7:not( .elementor-widget-image ),not-declared
 batch-052.json,c2264a7,_mask_size_scale,-webkit-mask-size,,322px,.elementor-element-c2264a7:not( .elementor-widget-image ),not-declared
 batch-052.json,c2264a7,_transform_scale_effect,--e-transform-scale,406,406,.elementor-element-c2264a7,not-comparable
@@ -15549,7 +15549,7 @@ batch-052.json,0638f43,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-06
 batch-052.json,0638f43,_mask_position,-webkit-mask-position,,32px 326px,.elementor-element-0638f43:not( .elementor-widget-image ),not-declared
 batch-052.json,0638f43,_mask_position_x,-webkit-mask-position-x,,32px,.elementor-element-0638f43:not( .elementor-widget-image ),not-declared
 batch-052.json,0638f43,_mask_position_y,-webkit-mask-position-y,,326px,.elementor-element-0638f43:not( .elementor-widget-image ),not-declared
-batch-052.json,0638f43,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-0638f43:not( .elementor-widget-image ),not-declared
+batch-052.json,0638f43,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-0638f43:not( .elementor-widget-image ),not-declared
 batch-052.json,0638f43,_mask_size,-webkit-mask-size,,313px,.elementor-element-0638f43:not( .elementor-widget-image ),not-declared
 batch-052.json,0638f43,_mask_size_scale,-webkit-mask-size,,313px,.elementor-element-0638f43:not( .elementor-widget-image ),not-declared
 batch-052.json,0638f43,_transform_scale_effect,--e-transform-scale,739,739,.elementor-element-0638f43,not-comparable
@@ -15754,7 +15754,7 @@ batch-053.json,1134e6f,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-11
 batch-053.json,1134e6f,_mask_position,-webkit-mask-position,,299px 431px,.elementor-element-1134e6f:not( .elementor-widget-image ),not-declared
 batch-053.json,1134e6f,_mask_position_x,-webkit-mask-position-x,,299px,.elementor-element-1134e6f:not( .elementor-widget-image ),not-declared
 batch-053.json,1134e6f,_mask_position_y,-webkit-mask-position-y,,431px,.elementor-element-1134e6f:not( .elementor-widget-image ),not-declared
-batch-053.json,1134e6f,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-1134e6f:not( .elementor-widget-image ),not-declared
+batch-053.json,1134e6f,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-1134e6f:not( .elementor-widget-image ),not-declared
 batch-053.json,1134e6f,_mask_size,-webkit-mask-size,,27px,.elementor-element-1134e6f:not( .elementor-widget-image ),not-declared
 batch-053.json,1134e6f,_mask_size_scale,-webkit-mask-size,,27px,.elementor-element-1134e6f:not( .elementor-widget-image ),not-declared
 batch-053.json,1134e6f,_transform_scale_effect,--e-transform-scale,55,55,.elementor-element-1134e6f,not-comparable
@@ -15976,7 +15976,7 @@ batch-054.json,8938086,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-89
 batch-054.json,8938086,_mask_position,-webkit-mask-position,,167px 119px,.elementor-element-8938086:not( .elementor-widget-image ),not-declared
 batch-054.json,8938086,_mask_position_x,-webkit-mask-position-x,,167px,.elementor-element-8938086:not( .elementor-widget-image ),not-declared
 batch-054.json,8938086,_mask_position_y,-webkit-mask-position-y,,119px,.elementor-element-8938086:not( .elementor-widget-image ),not-declared
-batch-054.json,8938086,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-8938086:not( .elementor-widget-image ),not-declared
+batch-054.json,8938086,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-8938086:not( .elementor-widget-image ),not-declared
 batch-054.json,8938086,_mask_size,-webkit-mask-size,,410px,.elementor-element-8938086:not( .elementor-widget-image ),not-declared
 batch-054.json,8938086,_mask_size_scale,-webkit-mask-size,,410px,.elementor-element-8938086:not( .elementor-widget-image ),not-declared
 batch-054.json,8938086,_transform_scale_effect,--e-transform-scale,186,186,.elementor-element-8938086,not-comparable
@@ -16495,7 +16495,7 @@ batch-055.json,439833e,_grid_row_custom,grid-row,,eh-sweep,.elementor-element-43
 batch-055.json,439833e,_mask_position,-webkit-mask-position,,908px 299px,.elementor-element-439833e:not( .elementor-widget-image ),not-declared
 batch-055.json,439833e,_mask_position_x,-webkit-mask-position-x,,908px,.elementor-element-439833e:not( .elementor-widget-image ),not-declared
 batch-055.json,439833e,_mask_position_y,-webkit-mask-position-y,,299px,.elementor-element-439833e:not( .elementor-widget-image ),not-declared
-batch-055.json,439833e,_mask_shape,-webkit-mask-image,,"url(""http://moksaweb.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-439833e:not( .elementor-widget-image ),not-declared
+batch-055.json,439833e,_mask_shape,-webkit-mask-image,,"url(""https://example.com/wp-content/plugins/elementor/assets/mask-shapes/circle.svg"")",.elementor-element-439833e:not( .elementor-widget-image ),not-declared
 batch-055.json,439833e,_mask_size,-webkit-mask-size,,220px,.elementor-element-439833e:not( .elementor-widget-image ),not-declared
 batch-055.json,439833e,_mask_size_scale,-webkit-mask-size,,220px,.elementor-element-439833e:not( .elementor-widget-image ),not-declared
 batch-055.json,439833e,_transform_scale_effect,--e-transform-scale,230,230,.elementor-element-439833e,not-comparable

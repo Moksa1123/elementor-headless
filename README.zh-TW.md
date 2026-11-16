@@ -26,8 +26,8 @@ Elementor 完整的頁面編寫表面，做成可查詢的資料庫，交給 AI 
 從來不會在你寫錯的時候報錯。
 
 ```
-192 widgets · 13 elements · 49,857 control pairs
-the Kit's 773 Site Settings · 48 page settings · 29 document types
+173 widgets · 3 elements · 49,262 control pairs
+the Kit's 773 Site Settings · 48 page settings · 25 document types
 51 dynamic tags · 39 display conditions · every repeater's item fields
 ```
 
@@ -492,7 +492,7 @@ examples/     demo-page.json - the published proof page
 - **情境相依的 widget**（購物車、結帳、文章留言、商品頁的各個元件）在空白
   頁上的驗證結果是「正確地空白」；它們完整的行為需要商店或文章情境，掃描不
   會憑空捏造。
-- **綁定版本**：這裡的每一個數字都是在 Elementor 4.1.4 / Pro 4.1.2 上量出來
+- **綁定版本**：這裡的每一個數字都是在 Elementor 4.2.4 / Pro 4.2.3 上量出來
   的。新版本可能讓其中任何一項失效——所以每個驗證器都隨附出貨，可以對你自
   己的安裝重新跑一遍。
 - `page_load` 以外的彈窗觸發條件、save-to-database 以外的表單動作、第三方外

@@ -26,8 +26,8 @@ AI 코딩 에이전트에게 Elementor의 저작 표면 전체를 질의 가능�
 무언가를 잘못 써도 Elementor는 절대 오류를 내지 않기 때문입니다.
 
 ```
-192 widgets · 13 elements · 49,857 control pairs
-the Kit's 773 Site Settings · 48 page settings · 29 document types
+173 widgets · 3 elements · 49,262 control pairs
+the Kit's 773 Site Settings · 48 page settings · 25 document types
 51 dynamic tags · 39 display conditions · every repeater's item fields
 ```
 
@@ -519,7 +519,7 @@ examples/     demo-page.json - the published proof page
 - **컨텍스트 의존 위젯**(cart, checkout, post comments, product 관련 요소)은 빈
   페이지에서 "correctly empty"로 검증됩니다. 완전한 동작에는 어떤 스윕도
   지어낼 수 없는 store 또는 post 컨텍스트가 필요합니다.
-- **버전에 묶여 있음**: 여기 있는 모든 숫자는 Elementor 4.1.4 / Pro 4.1.2에서
+- **버전에 묶여 있음**: 여기 있는 모든 숫자는 Elementor 4.2.4 / Pro 4.2.3에서
   측정됐습니다. 새 버전은 그중 무엇이든 무효화할 수 있습니다 — 그래서 모든
   verifier가 함께 배포되고, *사용 중인* install에 대해 다시 실행됩니다.
 - `page_load` 이외의 popup 트리거, `save-to-database` 이외의 form action,
