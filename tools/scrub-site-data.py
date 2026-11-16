@@ -49,23 +49,22 @@ DOC_DEFAULTS = {
 # Product attribute taxonomies are created per store.
 SITE_TAXONOMY = re.compile(r"^pa_")
 
-SITE_HOST = re.compile(r"https?://(?:www\.)?(?:em925\.com|moksaweb\.com|provisionlab\.net)", re.I)
+# Asset URLs are built from the site's own host (ELEMENTOR_ASSETS_URL).
+SITE_HOST = re.compile(r"https?://(?!example\.com/)[^/\"'\s()]+(?=/wp-content/)", re.I)
 NEUTRAL_HOST = "https://example.com"
 
-# Form email defaults are get_option('admin_email'), the blog name and
-# "email@<site domain>".
-SITE_TEXT = [
-    (re.compile(r"[\w.+-]+@gmail\.com"), "admin@example.com"),
-    (re.compile(r"@(?:em925\.com|moksaweb\.com|provisionlab\.net)", re.I), "@example.com"),
-    (re.compile(r"\bEm925\b"), "Site Name"),
-]
+# Form email defaults are get_option('admin_email'), "email@<site domain>" and
+# the blog name. Data holds no other e-mail addresses.
+EMAIL = re.compile(r"\b([\w.+-]+)@(?!example\.com\b)[\w-]+(?:\.[\w-]+)+")
+BLOG_NAME_FIELDS = re.compile(r"^email_from_name(_\d+)?$")
+SUBJECT = re.compile(r'(New message from \\?")[^"\\]*(\\?")')
+SITE_NAME = "Site Name"
 
 
 def scrub_str(s: str) -> str:
     s = SITE_HOST.sub(NEUTRAL_HOST, s)
-    for pat, rep in SITE_TEXT:
-        s = pat.sub(rep, s)
-    return s
+    s = EMAIL.sub(lambda m: ("email" if m.group(1) == "email" else "admin") + "@example.com", s)
+    return SUBJECT.sub(lambda m: m.group(1) + SITE_NAME + m.group(2), s)
 
 
 def scrub_options(opts):
@@ -99,6 +98,8 @@ def scrub_json(o, owner: str = "", doc: bool = False):
                     out["default"] = ""
             elif "options" in out:
                 out["options"] = scrub_options(out["options"])
+            if BLOG_NAME_FIELDS.match(name) and isinstance(out.get("default"), str):
+                out["default"] = SITE_NAME
             if doc and name in DOC_DEFAULTS and "default" in out:
                 out["default"] = DOC_DEFAULTS[name]
         return out
@@ -125,6 +126,8 @@ def scrub_csv(text: str) -> str:
         if ci is not None and ci < len(r) and THEME_CONTROL.match(r[ci]):
             continue
         r = [scrub_str(c) for c in r]
+        if ci is not None and dfl is not None and BLOG_NAME_FIELDS.match(r[ci]) and r[dfl]:
+            r[dfl] = SITE_NAME
         if oi is not None and ci is not None and (r[oi], r[ci]) in SITE_OPTIONS:
             if opt is not None:
                 r[opt] = ""
